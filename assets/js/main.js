@@ -35,7 +35,7 @@
       return storedTheme;
     }
 
-    return "light";
+    return docEl.dataset.defaultTheme === "dark" ? "dark" : "light";
   }
 
   function updateThemeButtons(theme) {

@@ -1,12 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-default-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>MS Portfolio</title>
+    <title>Mahmoud Samhoud — Mechanical Engineering & Simulation</title>
     <meta content="Mahmoud Samhoud — Mechanical Simulation and Static Equipment Engineer. Explore mechanical engineering, simulation, and engineering software projects." name="description" />
     <meta content="" name="keywords" />
 
+    <style>html,body{background:#10120f}</style>
     <script src="assets/js/theme-init.js"></script>
 
     <!-- Favicons -->
@@ -17,7 +18,7 @@
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
 
@@ -48,202 +49,31 @@
   <body class="index-page">
     <a class="skip-link" href="#portfolio">Skip to projects</a>
     <header id="header" class="header portfolio-header">
-      <button type="button" class="header-toggle bi bi-list" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navmenu"></button>
-      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
-        <ul>
-          <li><a href="#hero" aria-label="Home" title="Home"><i class="bi bi-house navicon" aria-hidden="true"></i><span>Home</span></a></li>
-          <li><a href="#about" aria-label="About" title="About"><i class="bi bi-person navicon" aria-hidden="true"></i><span>About</span></a></li>
-          <li><a href="#resume" aria-label="Experience" title="Experience"><i class="bi bi-file-earmark-text navicon" aria-hidden="true"></i><span>Experience</span></a></li>
-          <li><a href="#skills" aria-label="Tools" title="Tools"><i class="bi bi-tools navicon" aria-hidden="true"></i><span>Tools</span></a></li>
-          <li><a href="#portfolio" aria-label="Projects" title="Projects"><i class="bi bi-images navicon" aria-hidden="true"></i><span>Projects</span></a></li>
-          <li><a href="#contact" aria-label="Contact" title="Contact"><i class="bi bi-envelope navicon" aria-hidden="true"></i><span>Contact</span></a></li>
-        </ul>
-      </nav>
-    </header>
-      <button type="button" class="header-theme" data-theme-toggle aria-label="Switch to dark theme"><i class="bi bi-sun icon-light" aria-hidden="true"></i><i class="bi bi-moon-stars icon-dark" aria-hidden="true"></i></button>
-
-    <main class="main">
+<a class="site-brand" href="#hero" aria-label="Mahmoud Samhoud home"><span class="brand-monogram">ms<span>°</span></span><span class="brand-caption">MAHMOUD<br>SAMHOUD</span></a>
+<nav id="navmenu" class="navmenu" aria-label="Main navigation"><ul>
+<li><a href="#about"><span>About</span></a></li><li><a href="#portfolio"><span>Work</span></a></li><li><a href="#resume"><span>Experience</span></a></li><li><a href="#skills"><span>Toolkit</span></a></li><li><a href="#contact"><span>Let’s talk</span></a></li>
+</ul></nav><div class="header-controls">
+<button type="button" class="motion-toggle" aria-pressed="false" aria-label="Pause interface animations"><span class="motion-icon" aria-hidden="true">Ⅱ</span><span class="motion-label">Motion on</span></button>
+<button type="button" class="header-theme" data-theme-toggle aria-label="Switch to light theme"><i class="bi bi-sun icon-light" aria-hidden="true"></i><i class="bi bi-moon-stars icon-dark" aria-hidden="true"></i></button>
+<button type="button" class="header-toggle bi bi-list" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navmenu"></button></div></header>
+<main class="main">
       <!-- Hero Section -->
-      <section id="hero" class="hero section light-background">
-        <img
-          id="hero-cover"
-          width="1672" height="941" fetchpriority="high"
-          src="assets/img/Cover/portfolio-light-v3.jpg"
-          alt=""
-        />
-
-        <div class="container" data-aos="zoom-out">
-          <div class="row">
-            <div class="col-lg-8">
-              <h1>Mahmoud<br />Samhoud<span class="name-dot">.</span></h1>
-<p class="hero-role">
-                I'm a
-                <span
-                  class="typed"
-                  data-typed-items="Mechanical Simulation Engineer, Static Equipment Engineer, Freelancer"
-                  >Mechanical Simulation Engineer</span
-                ><span
-                  class="typed-cursor typed-cursor--blink"
-                  aria-hidden="true"
-                ></span>
-              </p>
-<p class="hero-tagline">
-                Predicting failure, optimizing performance, and validating
-                designs through high-fidelity mechanical simulation.
-              </p>
-
-              <div class="hero-actions"><a href="#portfolio" class="hero-cta">Explore my projects <i class="bi bi-arrow-down-right" aria-hidden="true"></i></a><a href="#resume" class="text-link">My experience <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></div>
-
-
-<p class="hero-motto" aria-label="Design, Simulate, Automate, Validate, Deliver">
-                <span class="hero-motto-word">Design</span>
-                <span class="hero-motto-word">Simulate</span>
-                <span class="hero-motto-word">Automate</span>
-                <span class="hero-motto-word">Validate</span>
-                <span class="hero-motto-word">Deliver</span>
-              </p>
-              <div class="social-links">
-                <a
-                  href="https://www.linkedin.com/in/mahmoudsamhoud/"
-                  target="_blank"
-                  title="linkedIn"
-                  ><i class="bi bi-linkedin"></i
-                ></a>
-
-                <a
-                  href="https://github.com/mahmoudsamhoud"
-                  target="_blank"
-                  title="GitHub"
-                  ><i class="bi bi-github"></i
-                ></a>
-                <a href="https://www.hackerrank.com/profile/mahmoudsamhoud0" target="_blank" rel="noopener noreferrer" title="HackerRank" aria-label="HackerRank profile">
-                  <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M12 1 22 6.5v11L12 23 2 17.5v-11L12 1Zm-4 5v12h2v-5h4v5h2V6h-2v5h-4V6H8Z"/></svg>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- /Hero Section -->
-      <div class="discipline-strip" aria-label="Engineering focus"><span>DESIGN</span><span>SIMULATION</span><span>AUTOMATION</span><span>STATIC EQUIPMENT</span></div>
-
-      <!-- Portfolio Section -->
-      <section id="portfolio" class="portfolio section">
-        <!-- Section Title -->
-        <div class="container section-title" data-aos="fade-up">
-          <span class="section-eyebrow">01 / SELECTED WORK</span>
-          <h2>Ideas, engineered.</h2>
-          <p>Explore my recent work.</p>
-        </div>
-        <!-- End Section Title -->
-
-        <div class="container">
-          <div
-            class="isotope-layout"
-            data-default-filter="*"
-            data-layout="masonry"
-            data-sort="original-order"
-          >
-            <ul
-              class="portfolio-filters isotope-filters"
-              data-aos="fade-up"
-              data-aos-delay="100"
-            >
-              <li data-filter="*" class="filter-active" role="button" tabindex="0">All</li>
-              <li data-filter=".filter-mechanical-design" role="button" tabindex="0">Mechanical Design</li>
-              <li data-filter=".filter-mechanical-simulation" role="button" tabindex="0">Mechanical Simulation</li>
-              <li data-filter=".filter-engineering-software" role="button" tabindex="0">Engineering Software</li>
-              <li data-filter=".filter-static-equipment" role="button" tabindex="0">Static Equipment</li>
-            </ul>
-            <!-- End Portfolio Filters -->
-
-            <div
-              class="row gy-4 isotope-container"
-              data-aos="fade-up"
-              data-aos-delay="200"
-            >
-              <div
-                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-engineering-software"
-                data-project="project-1" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-1"
-              >
-                <img loading="lazy" decoding="async"
-                  src="assets/projects/Pr01-ExtruCAD/work-06.jpg"
-                  class="img-fluid"
-                  alt="ExtruCAD"
-                />
-                <div class="portfolio-info">
-                  <span class="project-index">01 / ENGINEERING SOFTWARE</span><h4>ExtruCAD<i class="bi bi-arrow-up-right" aria-hidden="true"></i></h4><p>Cold extrusion calculations, brought together in a dedicated engineering tool.</p><span class="project-open">Explore project</span>
-                </div>
-              </div>
-              <!-- End Portfolio Item -->
-
-              <div
-                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-mechanical-simulation"
-                data-project="project-2" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-2"
-              >
-                <img loading="lazy" decoding="async"
-                  src="assets/projects/Pr02-Motion-Analysis/work-07.jpg"
-                  class="img-fluid"
-                  alt="Motion Analysis"
-                />
-                <div class="portfolio-info">
-                  <span class="project-index">02 / MECHANICAL SIMULATION</span><h4>Motion Analysis<i class="bi bi-arrow-up-right" aria-hidden="true"></i></h4><p>Exploring inline-engine kinematics through MATLAB and SolidWorks.</p><span class="project-open">Explore project</span>
-                </div>
-              </div>
-              <!-- End Portfolio Item -->
-
-              <div
-                class="col-lg-4 col-md-6 portfolio-item isotope-item filter-mechanical-design"
-                data-project="project-3" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-3"
-              >
-                <img loading="lazy" decoding="async"
-                  src="assets/projects/Pr03-Nesting-Plates/BalerBodyRightSideMesh.PNG"
-                  class="img-fluid"
-                  alt="Nesting Plates"
-                />
-                <div class="portfolio-info">
-                  <span class="project-index">03 / MECHANICAL DESIGN</span><h4>Nesting Plates<i class="bi bi-arrow-up-right" aria-hidden="true"></i></h4><p>Comparing plate layouts to improve material use and reduce scrap.</p><span class="project-open">Explore project</span>
-                </div>
-              </div>
-              <!-- End Portfolio Item -->
-              <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-engineering-software" data-project="project-orbit" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-orbit">
-                <img loading="lazy" decoding="async" src="assets/projects/Pr04-Orbit-Analyzer/ui-analysis.png" class="img-fluid" alt="Orbit Analyzer desktop UI with raw and filtered shaft orbits and frequency spectrum" />
-                <div class="portfolio-info">
-                  <span class="project-index">04 / ENGINEERING SOFTWARE</span><h4>Orbit Analyzer<i class="bi bi-arrow-up-right" aria-hidden="true"></i></h4><p>From vibration recordings to verified shaft-orbit plots, with a complete Python desktop workflow.</p><span class="project-open">Explore project</span>
-                </div>
-              </div>
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-engineering-software filter-static-equipment" data-project="project-tank" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-tank">
-<img loading="lazy" decoding="async" src="assets/projects/Pr05-Storage-Tank-Design-Tool/tank-overview.svg" class="img-fluid" alt="Storage Tank Design Tool — illustrated tank elevation and plan" />
-<div class="portfolio-info"><span class="project-index">05 / STATIC EQUIPMENT</span><h4>Storage Tank Design Tool<i class="bi bi-arrow-up-right" aria-hidden="true"></i></h4><p>Tank configuration, engineering checks and drawing outputs in one browser application.</p><span class="project-open">Explore project</span></div></div>
-
-<!-- VIBRATION CARDS START -->
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-engineering-software" data-project="project-press" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-press"><img loading="lazy" decoding="async" src="assets/projects/Pr06-Blind-Press-Vibration/cover.png" class="img-fluid" alt="Blind Press Vibration Analysis: measured spectrum"><div class="portfolio-info"><span class="project-index">06 / ENGINEERING SOFTWARE</span><h4>Blind Press Vibration Analysis<i class="bi bi-arrow-up-right" aria-hidden="true"></i></h4><p>A single press recording connects time-domain statistics, frequency content, modulation, repetition and a circular waveform view.</p><span class="project-open">Explore project</span></div></div>
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-engineering-software" data-project="project-bearing" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-bearing"><img loading="lazy" decoding="async" src="assets/projects/Pr07-Bearing-Vibration/cover.png" class="img-fluid" alt="Bearing Vibration Analysis: measured spectrum"><div class="portfolio-info"><span class="project-index">07 / ENGINEERING SOFTWARE</span><h4>Bearing Vibration Analysis<i class="bi bi-arrow-up-right" aria-hidden="true"></i></h4><p>A reproducible analysis of the supplied bearing waveform, bringing spectral, envelope, cepstral and time-varying views into one project.</p><span class="project-open">Explore project</span></div></div>
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-engineering-software" data-project="project-rotor" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-rotor"><img loading="lazy" decoding="async" src="assets/projects/Pr08-Rotor-Spectral-Diagnostics/cover.png" class="img-fluid" alt="Two-Channel Rotor Diagnostics: measured spectrum"><div class="portfolio-info"><span class="project-index">08 / ENGINEERING SOFTWARE</span><h4>Two-Channel Rotor Diagnostics<i class="bi bi-arrow-up-right" aria-hidden="true"></i></h4><p>Full-spectrum analysis and channel-mean trends share one paired displacement recording, with explicit timing and interpretation limits.</p><span class="project-open">Explore project</span></div></div>
-<!-- VIBRATION CARDS END -->
-<!-- WELD CLASH CARD -->
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-mechanical-design" data-project="project-washing-machine" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-washing-machine"><img loading="lazy" decoding="async" src="assets/projects/Pr11-Washing-Machine/cover.jpg" class="img-fluid" alt="Washing machine shaft and drum CAD assembly"><div class="portfolio-info"><span class="project-index">11 / UNIVERSITY PROJECT</span><h4>Washing Machine Shaft</h4><p>Third-year mechanical engineering group project: shaft design, bearing selection and assembly documentation.</p><span class="project-open">Explore project</span></div></div>
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-mechanical-design" data-project="project-differential" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-differential"><img loading="lazy" decoding="async" src="assets/projects/Pr10-Differential-Gearbox/cover.jpg" class="img-fluid" alt="Differential gearbox complete CAD assembly"><div class="portfolio-info"><span class="project-index">10 / MECHANICAL DESIGN</span><h4>Differential Gearbox</h4><p>A complete SolidWorks assembly study with every component illustrated, material selections and a full-HD assembly film.</p><span class="project-open">Explore project</span></div></div>
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-engineering-software filter-static-equipment" data-project="project-weld-clash" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-weld-clash"><img loading="lazy" decoding="async" src="assets/projects/Pr09-Weld-Clash-Check/cover.svg" class="img-fluid" alt="Weld Clash Check: vessel nozzle, seam and attachment spacing"><div class="portfolio-info"><span class="project-index">09 / STATIC EQUIPMENT</span><h4>Weld Clash Check</h4><p>Evaluate nozzle, weld and attachment clearances, inspect conflicts and refine vessel layouts.</p><span class="project-open">Explore project</span></div></div>
-
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-mechanical-simulation" data-project="project-snap-fit" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-snap-fit"><img loading="lazy" decoding="async" src="assets/projects/Pr12-Snap-Fit-Analysis/motion-poster.jpg" class="img-fluid" alt="ANSYS snap-fit insertion mesh and deformation"><div class="portfolio-info"><span class="project-index">12 / MECHANICAL SIMULATION</span><h4>Snap-fit Analysis</h4><p>Nonlinear ABS contact analysis with a complete insertion animation and an evidence-based FEA report.</p><span class="project-open">Explore project</span></div></div>
-            </div>
-            <!-- End Portfolio Container -->
-          </div>
-        </div>
-      </section>
-      <!-- /Portfolio Section -->
-
+      <section id="hero" class="hero section"><div class="container">
+<div class="hero-intro"><div><p class="hero-kicker entrance">MECHANICAL SIMULATION & STATIC EQUIPMENT</p><h1 class="entrance">Mahmoud<br>Samhoud<span class="name-dot">.</span></h1></div>
+<div class="hero-summary entrance"><p class="hero-statement">Engineering, from<br><em>question to solution.</em></p><p class="hero-description">I turn mechanical challenges into validated designs, detailed simulations, and practical engineering software.</p>
+<div class="hero-actions"><a href="#portfolio" class="primary-button">Explore my projects</a><a href="#about" class="text-link">About me</a></div>
+<div class="hero-socials"><a href="https://www.linkedin.com/in/mahmoudsamhoud/" target="_blank" rel="noopener noreferrer">LinkedIn</a><span>/</span><a href="https://github.com/mahmoudsamhoud" target="_blank" rel="noopener noreferrer">GitHub</a></div></div></div>
+<div class="hero-bottom"><span class="availability"><span aria-hidden="true"></span>Available for freelance projects</span><a href="#portfolio" class="scroll-cue">Explore all 12 projects</a><span class="hero-location">RESIDENT IN EGYPT, WORK EVERYWHERE</span></div></div></section>
       <!-- About Section -->
       <section id="about" class="about section">
         <!-- Section Title -->
-        <div class="container section-title" data-aos="fade-up">
-          <span class="section-eyebrow">02 / PROFILE</span>
-          <h2>Engineering with purpose.</h2>
+        <div class="container section-title" >
+          <span class="section-eyebrow">PROFILE</span>
+          <h2>An engineer.<br><span class="muted-heading">A problem solver.</span></h2>
         </div>
         <!-- End Section Title -->
 
-        <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="container"  >
           <div class="row gy-4 justify-content-center">
             <div class="col-lg-12 content">
               <p>I turn engineering questions into models, calculations, and practical design decisions.</p>
@@ -277,18 +107,127 @@
       </section>
       <!-- /About Section -->
 
+      <!-- Portfolio Section -->
+      <section id="portfolio" class="portfolio section">
+        <!-- Section Title -->
+        <div class="container section-title" >
+          <span class="section-eyebrow">SELECTED WORK</span>
+          <h2>Selected projects<span class="name-dot">.</span></h2>
+          <p>Design studies, simulations, and software. Real problems, explored in depth.</p><span class="work-count" aria-live="polite">12 projects</span>
+        </div>
+        <!-- End Section Title -->
+
+        <div class="container">
+          <div
+            class="project-layout"
+            data-default-filter="*"
+            data-layout="masonry"
+            data-sort="original-order"
+          >
+            <ul
+              class="portfolio-filters isotope-filters"
+
+
+            >
+              <li data-filter="*" class="filter-active" role="button" tabindex="0">All</li>
+              <li data-filter=".filter-mechanical-design" role="button" tabindex="0">Mechanical Design</li>
+              <li data-filter=".filter-mechanical-simulation" role="button" tabindex="0">Mechanical Simulation</li>
+              <li data-filter=".filter-engineering-software" role="button" tabindex="0">Engineering Software</li>
+              <li data-filter=".filter-static-equipment" role="button" tabindex="0">Static Equipment</li>
+            </ul>
+            <!-- End Portfolio Filters -->
+
+            <div
+              class="row gy-4 isotope-container"
+
+
+            >
+              <div class="portfolio-item isotope-item filter-mechanical-simulation" data-project="project-snap-fit" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-snap-fit"><div class="project-media"><img loading="lazy" decoding="async" src="assets/projects/Pr12-Snap-Fit-Analysis/motion-poster.jpg" class="img-fluid" alt="ANSYS snap-fit insertion mesh and deformation"></div><div class="portfolio-info"><span class="project-index">MECHANICAL SIMULATION</span><h4>Snap-fit Analysis</h4><p>Nonlinear ABS contact analysis with a complete insertion animation and an evidence-based FEA report.</p><span class="project-open">Explore project<span class="project-open-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></span></div></div>
+              <!-- End Portfolio Item -->
+
+              <div class="portfolio-item isotope-item filter-mechanical-design" data-project="project-differential" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-differential"><div class="project-media"><img loading="lazy" decoding="async" src="assets/projects/Pr10-Differential-Gearbox/cover.jpg" class="img-fluid" alt="Differential gearbox complete CAD assembly"></div><div class="portfolio-info"><span class="project-index">MECHANICAL DESIGN</span><h4>Differential Gearbox</h4><p>A complete SolidWorks assembly study with every component illustrated, material selections and a full-HD assembly film.</p><span class="project-open">Explore project<span class="project-open-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></span></div></div>
+              <!-- End Portfolio Item -->
+
+              <div class="portfolio-item isotope-item filter-engineering-software filter-static-equipment" data-project="project-tank" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-tank"><div class="project-media">
+<img loading="lazy" decoding="async" src="assets/projects/Pr05-Storage-Tank-Design-Tool/tank-overview.svg" class="img-fluid" alt="Storage Tank Design Tool — illustrated tank elevation and plan" /></div>
+<div class="portfolio-info"><span class="project-index">STATIC EQUIPMENT</span><h4>Storage Tank Design Tool</h4><p>Tank configuration, engineering checks and drawing outputs in one browser application.</p><span class="project-open">Explore project<span class="project-open-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></span></div></div>
+              <!-- End Portfolio Item -->
+              <div
+                class="portfolio-item isotope-item filter-engineering-software"
+                data-project="project-1" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-1"
+              ><div class="project-media">
+                <img loading="lazy" decoding="async"
+                  src="assets/projects/Pr01-ExtruCAD/work-06.jpg"
+                  class="img-fluid"
+                  alt="ExtruCAD"
+                /></div>
+                <div class="portfolio-info">
+                  <span class="project-index">ENGINEERING SOFTWARE</span><h4>ExtruCAD</h4><p>Cold extrusion calculations, brought together in a dedicated engineering tool.</p><span class="project-open">Explore project<span class="project-open-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></span>
+                </div>
+              </div>
+<div
+                class="portfolio-item isotope-item filter-mechanical-simulation"
+                data-project="project-2" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-2"
+              ><div class="project-media">
+                <img loading="lazy" decoding="async"
+                  src="assets/projects/Pr02-Motion-Analysis/work-07.jpg"
+                  class="img-fluid"
+                  alt="Motion Analysis"
+                /></div>
+                <div class="portfolio-info">
+                  <span class="project-index">MECHANICAL SIMULATION</span><h4>Motion Analysis</h4><p>Exploring inline-engine kinematics through MATLAB and SolidWorks.</p><span class="project-open">Explore project<span class="project-open-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></span>
+                </div>
+              </div>
+
+<!-- VIBRATION CARDS START -->
+<div class="portfolio-item isotope-item filter-engineering-software filter-static-equipment" data-project="project-weld-clash" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-weld-clash"><div class="project-media"><img loading="lazy" decoding="async" src="assets/projects/Pr09-Weld-Clash-Check/cover.svg" class="img-fluid" alt="Weld Clash Check: vessel nozzle, seam and attachment spacing"></div><div class="portfolio-info"><span class="project-index">STATIC EQUIPMENT</span><h4>Weld Clash Check</h4><p>Evaluate nozzle, weld and attachment clearances, inspect conflicts and refine vessel layouts.</p><span class="project-open">Explore project<span class="project-open-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></span></div></div>
+<div class="portfolio-item isotope-item filter-engineering-software" data-project="project-orbit" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-orbit"><div class="project-media">
+                <img loading="lazy" decoding="async" src="assets/projects/Pr04-Orbit-Analyzer/ui-analysis.png" class="img-fluid" alt="Orbit Analyzer desktop UI with raw and filtered shaft orbits and frequency spectrum" /></div>
+                <div class="portfolio-info">
+                  <span class="project-index">ENGINEERING SOFTWARE</span><h4>Orbit Analyzer</h4><p>From vibration recordings to verified shaft-orbit plots, with a complete Python desktop workflow.</p><span class="project-open">Explore project<span class="project-open-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></span>
+                </div>
+              </div>
+<div class="portfolio-item isotope-item filter-mechanical-design" data-project="project-washing-machine" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-washing-machine"><div class="project-media"><img loading="lazy" decoding="async" src="assets/projects/Pr11-Washing-Machine/cover.jpg" class="img-fluid" alt="Washing machine shaft and drum CAD assembly"></div><div class="portfolio-info"><span class="project-index">UNIVERSITY PROJECT</span><h4>Washing Machine Shaft</h4><p>Third-year mechanical engineering group project: shaft design, bearing selection and assembly documentation.</p><span class="project-open">Explore project<span class="project-open-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></span></div></div>
+<!-- VIBRATION CARDS END -->
+<!-- WELD CLASH CARD -->
+<div
+                class="portfolio-item isotope-item filter-mechanical-design"
+                data-project="project-3" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-3"
+              ><div class="project-media">
+                <img loading="lazy" decoding="async"
+                  src="assets/projects/Pr03-Nesting-Plates/BalerBodyRightSideMesh.PNG"
+                  class="img-fluid"
+                  alt="Nesting Plates"
+                /></div>
+                <div class="portfolio-info">
+                  <span class="project-index">MECHANICAL DESIGN</span><h4>Nesting Plates</h4><p>Comparing plate layouts to improve material use and reduce scrap.</p><span class="project-open">Explore project<span class="project-open-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></span>
+                </div>
+              </div>
+<div class="portfolio-item isotope-item filter-engineering-software" data-project="project-rotor" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-rotor"><div class="project-media"><img loading="lazy" decoding="async" src="assets/projects/Pr08-Rotor-Spectral-Diagnostics/cover.png" class="img-fluid" alt="Two-Channel Rotor Diagnostics: measured spectrum"></div><div class="portfolio-info"><span class="project-index">ENGINEERING SOFTWARE</span><h4>Two-Channel Rotor Diagnostics</h4><p>Full-spectrum analysis and channel-mean trends share one paired displacement recording, with explicit timing and interpretation limits.</p><span class="project-open">Explore project<span class="project-open-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></span></div></div>
+<div class="portfolio-item isotope-item filter-engineering-software" data-project="project-bearing" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-bearing"><div class="project-media"><img loading="lazy" decoding="async" src="assets/projects/Pr07-Bearing-Vibration/cover.png" class="img-fluid" alt="Bearing Vibration Analysis: measured spectrum"></div><div class="portfolio-info"><span class="project-index">ENGINEERING SOFTWARE</span><h4>Bearing Vibration Analysis</h4><p>A reproducible analysis of the supplied bearing waveform, bringing spectral, envelope, cepstral and time-varying views into one project.</p><span class="project-open">Explore project<span class="project-open-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></span></div></div>
+
+<div class="portfolio-item isotope-item filter-engineering-software" data-project="project-press" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="project-press"><div class="project-media"><img loading="lazy" decoding="async" src="assets/projects/Pr06-Blind-Press-Vibration/cover.png" class="img-fluid" alt="Blind Press Vibration Analysis: measured spectrum"></div><div class="portfolio-info"><span class="project-index">ENGINEERING SOFTWARE</span><h4>Blind Press Vibration Analysis</h4><p>A single press recording connects time-domain statistics, frequency content, modulation, repetition and a circular waveform view.</p><span class="project-open">Explore project<span class="project-open-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span></span></div></div>
+            </div>
+            <!-- End Portfolio Container -->
+          </div>
+        </div>
+      </section>
+      <!-- /Portfolio Section -->
+
+
+
       <!-- Resume Section -->
       <section id="resume" class="resume section">
         <!-- Section Title -->
-        <div class="container section-title" data-aos="fade-up">
-          <span class="section-eyebrow">03 / BACKGROUND</span>
-          <h2>Built on engineering.</h2>
+        <div class="container section-title" >
+          <span class="section-eyebrow">BACKGROUND</span>
+          <h2>Where I’ve<br><span class="muted-heading">put it to work.</span></h2>
         </div>
         <!-- End Section Title -->
 
         <div class="container">
           <div class="row">
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="col-lg-6"  >
               <h3 class="resume-title">Professional Experience</h3>
               <div class="resume-item">
                 <h4>Static Equipment Engineer</h4>
@@ -346,19 +285,10 @@
               </div>
 
               <!-- Edn Resume Item -->
-              <div class="resume-item">
-                <h4>Mechanical Engineer (Intern)</h4>
-                <h5>Jul 2020 - Aug 2020</h5>
-                <p>
-                  <em
-                    >Electricity Distribution Company</em
-                  >
-                </p>
-              </div>
               <!-- Edn Resume Item -->
             </div>
 
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="col-lg-6"  >
               <!-- Edn Resume Item -->
 
               <h3 class="resume-title">Education</h3>
@@ -394,12 +324,12 @@
 
       <!-- Skills Section -->
       <section id="skills" class="skills section">
-        <div class="container section-title" data-aos="fade-up">
-          <span class="section-eyebrow">04 / TOOLKIT</span>
-          <h2>Tools behind the work.</h2>
+        <div class="container section-title" >
+          <span class="section-eyebrow">TOOLKIT</span>
+          <h2>The right tools.<br><span class="muted-heading">A thoughtful approach.</span></h2>
           <p>From design and simulation to engineering software and analysis.</p>
         </div>
-        <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="container"  >
           <div class="skills-columns">
             <div class="skills-column">
               <h3 class="masonry-category-label cat-design-sim">Design & Simulation</h3>
@@ -818,40 +748,40 @@
       <!-- Contact Section -->
       <section id="contact" class="contact section">
         <!-- Section Title -->
-        <div class="container section-title" data-aos="fade-up">
-          <span class="section-eyebrow">05 / CONTACT</span>
-          <h2>Let’s build something.</h2>
+        <div class="container section-title" >
+          <span class="section-eyebrow">CONTACT</span>
+          <h2>Have a challenge?<br><span class="muted-heading">Let’s work it out.</span></h2>
           <p>
-            Let's connect and explore how we can achieve great results together.
+            From simulation questions to engineering tools — tell me what you’re working on.
           </p>
         </div>
         <!-- End Section Title -->
 
-        <div class="container" data-aos="fade" data-aos-delay="100">
+        <div class="container"  >
           <div class="row gy-4">
             <div class="col-lg-4">
               <div
                 class="info-item d-flex"
-                data-aos="fade-up"
-                data-aos-delay="300"
+
+
               >
                 <i class="bi bi-telephone flex-shrink-0"></i>
                 <div>
                   <h3>Call Me</h3>
-                  <p>+20 106 026 0244</p>
+                  <p><a href="tel:+201060260244">+20 106 026 0244</a></p>
                 </div>
               </div>
               <!-- End Info Item -->
 
               <div
                 class="info-item d-flex"
-                data-aos="fade-up"
-                data-aos-delay="400"
+
+
               >
                 <i class="bi bi-envelope flex-shrink-0"></i>
                 <div>
                   <h3>Email Me</h3>
-                  <p>m.samhoud@hotmail.com</p>
+                  <p><a href="mailto:m.samhoud@hotmail.com">m.samhoud@hotmail.com</a></p>
                 </div>
               </div>
               <!-- End Info Item -->
@@ -862,8 +792,8 @@
                 action=""
                 class="php-email-form"
                 id="contact-form"
-                data-aos="fade-up"
-                data-aos-delay="200"
+
+
               >
                 <div class="row gy-4">
                   <div class="col-md-6">
@@ -960,13 +890,13 @@
     <!-- Scroll Top -->
     <a
       href="#"
-      id="scroll-top"
+      id="scroll-top" aria-label="Back to top"
       class="scroll-top d-flex align-items-center justify-content-center"
       ><i class="bi bi-arrow-up-short"></i
     ></a>
 
     <!-- Preloader -->
-    <div id="preloader"></div>
+
 
     <!-- Vendor JS Files -->
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
@@ -981,7 +911,8 @@
     <!-- Main JS File -->
     <script src="assets/js/main.js?v=reading-progress-v2-20261120"></script>
 
-    <!--=============== EMAIL JS ===============-->
+    <script src="assets/js/motion.js"></script>
+<!--=============== EMAIL JS ===============-->
     <script src="assets/vendor/php-email-form/connect.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
   </body>

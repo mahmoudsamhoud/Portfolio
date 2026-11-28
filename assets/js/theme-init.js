@@ -9,6 +9,6 @@
 
   document.documentElement.setAttribute(
     "data-theme",
-    stored === "dark" || stored === "light" ? stored : "light"
+    stored === "dark" || stored === "light" ? stored : (document.documentElement.dataset.defaultTheme || "light")
   );
 })();
