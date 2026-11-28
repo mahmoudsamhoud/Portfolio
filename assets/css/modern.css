@@ -5,26 +5,8 @@ html, body { background: var(--background-color, #10120f); }
   --heading-font: "Space Grotesk", "Inter", sans-serif;
   --nav-font: "Inter", sans-serif;
 }
-.index-page {
-  --background-color: #10120f; --surface-color: #191c17;
-  --heading-color: #f1f2e9; --default-color: #d3d7cc;
-  --secondary-text-color: #a4ac9c; --border-color: #32382d;
-  --secondary-color: #c4f269; --accent-color: #c4f269;
-  --primary-color: #c4f269; --contrast-color: #10120f;
-  --nav-color: #d3d7cc; --nav-hover-color: #c4f269;
-  --heading-font: "Space Grotesk", "Inter", sans-serif;
-  --shadow-soft: none; --radius-sm: 6px; --radius-md: 12px;
-  background: var(--background-color); color: var(--default-color);
-  font-size: 16px; overflow-x: clip;
-}
-[data-theme="light"] .index-page {
-  --background-color: #f3f5ef; --surface-color: #e7ebdf;
-  --heading-color: #20281b; --default-color: #37422f;
-  --secondary-text-color: #56624d; --border-color: #cbd3c0;
-  --secondary-color: #436b13; --accent-color: #436b13;
-  --primary-color: #436b13; --contrast-color: #fff;
-  --nav-color: #37422f; --nav-hover-color: #436b13;
-}
+.index-page { --shadow-soft:none; --radius-sm:6px; --radius-md:12px; background:var(--background-color); color:var(--default-color); font-size:16px; overflow-x:clip; }
+
 .index-page ::selection { background: var(--secondary-color); color: var(--background-color); }
 .index-page a { text-decoration: none; }
 .index-page :is(a,button,[tabindex]):focus-visible { outline: 2px solid var(--secondary-color); outline-offset: 5px; }
@@ -57,10 +39,8 @@ html, body { background: var(--background-color, #10120f); }
 .index-page .navmenu a.active::after { content: ""; position: absolute; bottom: 4px; left: 16px; right: 16px; height: 2px; background: var(--secondary-color); }
 .index-page .navmenu li:last-child a { color: var(--secondary-color); }
 .header-controls { display: flex; align-items: center; gap: 12px; }
-.header-theme,.motion-toggle { display: inline-flex; justify-content: center; align-items: center; gap: 8px; height: 44px; border: 1px solid var(--border-color); background: transparent; color: var(--heading-color); border-radius: 50px; }
+.header-theme { display: inline-flex; justify-content: center; align-items: center; gap: 8px; height: 44px; border: 1px solid var(--border-color); background: transparent; color: var(--heading-color); border-radius: 50px; }
 .header-theme { width: 44px; }
-.motion-toggle { padding: 0 14px; font-size: 12px; white-space: nowrap; }
-.motion-icon { font-size: 16px; }
 .header-theme .icon-light { display: none; }
 [data-theme="dark"] .header-theme .icon-light { display: inline; }
 [data-theme="dark"] .header-theme .icon-dark { display: none; }
@@ -164,7 +144,6 @@ html, body { background: var(--background-color, #10120f); }
   .hero-grid{gap:24px}.index-page .hero{min-height:850px;padding-top:140px}
   .index-page .hero h1{font-size:clamp(64px,8vw,96px)}
   .hero-location{display:none}
-  .motion-label{display:none}.motion-toggle{width:44px;padding:0}
   .index-page .isotope-container{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:800px){
@@ -172,7 +151,7 @@ html, body { background: var(--background-color, #10120f); }
   .index-page .portfolio-header{height:76px;padding:0 20px;justify-content:space-between}
   .brand-caption{display:block}.brand-monogram{font-size:34px}
   .index-page .header .header-toggle{display:flex;align-items:center;justify-content:center;position:static;width:44px;height:44px;background:transparent;color:var(--heading-color);margin:0;border:1px solid var(--border-color);border-radius:50%;font-size:22px}
-  .header-controls{gap:8px}.motion-toggle{display:inline-flex}
+  .header-controls{gap:8px}
   .index-page .navmenu{position:absolute;top:75px;left:0;right:0;padding:16px 20px 24px;background:var(--background-color);border-bottom:1px solid var(--border-color);visibility:hidden;opacity:0;pointer-events:none;transform:translateY(-8px);transition:.2s}
   .index-page .header-show .navmenu{visibility:visible;opacity:1;pointer-events:auto;transform:none}
   .index-page .navmenu ul{display:flex;align-items:stretch;flex-direction:column;gap:0}

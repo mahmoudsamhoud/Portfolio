@@ -3,18 +3,12 @@
  "use strict";
  const root=document.documentElement;
  const reduced=matchMedia("(prefers-reduced-motion: reduce)");
- const motionButton=document.querySelector(".motion-toggle");
- let preference=null;
- try { const saved=localStorage.getItem("portfolio-motion"); if(saved) preference=saved==="paused"; } catch {}
- let paused=preference??reduced.matches;
+ // Motion is on by default; respect the visitor's system accessibility setting.
+ let paused=reduced.matches;
  function applyMotion(){
-  paused=preference??reduced.matches;root.dataset.motion=paused?"paused":"running";
-  motionButton?.setAttribute("aria-pressed",String(paused));
-  motionButton?.setAttribute("aria-label",paused?"Enable interface animations":"Pause interface animations");
-  if(motionButton){motionButton.querySelector(".motion-label").textContent=paused?"Motion off":"Motion on";motionButton.querySelector(".motion-icon").textContent=paused?"▷":"Ⅱ";}
+  paused=reduced.matches;root.dataset.motion=paused?"paused":"running";
   if(paused){document.querySelectorAll(".is-pending").forEach(e=>e.classList.remove("is-pending"));document.getAnimations().forEach(a=>a.cancel());}
  }
- motionButton?.addEventListener("click",()=>{preference=!paused;try{localStorage.setItem("portfolio-motion",preference?"paused":"running");}catch{}applyMotion();});
  reduced.addEventListener("change",applyMotion);applyMotion();
  const cards=[...document.querySelectorAll(".portfolio-item")];
  const filters=[...document.querySelectorAll(".portfolio-filters [data-filter]")];

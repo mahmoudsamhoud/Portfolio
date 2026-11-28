@@ -1,0 +1,92 @@
+/* Shared brand colors for the portfolio, reports, and project summaries. */
+:root, :root[data-theme="dark"] {
+  --background-color: #10120f;
+  --surface-color: #191c17;
+  --heading-color: #f1f2e9;
+  --default-color: #d3d7cc;
+  --secondary-text-color: #a4ac9c;
+  --border-color: #32382d;
+  --primary-color: #c4f269;
+  --secondary-color: #c4f269;
+  --accent-color: #c4f269;
+  --contrast-color: #10120f;
+  --nav-color: #d3d7cc;
+  --nav-hover-color: #c4f269;
+  --nav-mobile-background-color: #191c17;
+  --nav-dropdown-background-color: #191c17;
+  --nav-dropdown-color: #d3d7cc;
+  --nav-dropdown-hover-color: #c4f269;
+  --nav-link-bg: #191c17;
+  --nav-link-active-bg: #c4f269;
+  --nav-link-border: #32382d;
+  --hero-overlay: rgba(16,18,15,.75);
+  --hero-fade-color: #10120f;
+  --shadow-soft: 0 4px 16px rgba(0,0,0,.12);
+  --shadow-card: 0 8px 24px rgba(0,0,0,.16);
+  --shadow-card-hover: 0 14px 32px rgba(0,0,0,.2);
+  --default-font: "Inter", system-ui, sans-serif;
+  --heading-font: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --nav-font: "Inter", system-ui, sans-serif;
+}
+:root[data-theme="light"] {
+  --background-color: #f3f5ef;
+  --surface-color: #e7ebdf;
+  --heading-color: #20281b;
+  --default-color: #37422f;
+  --secondary-text-color: #56624d;
+  --border-color: #cbd3c0;
+  --primary-color: #436b13;
+  --secondary-color: #436b13;
+  --accent-color: #436b13;
+  --contrast-color: #ffffff;
+  --nav-color: #37422f;
+  --nav-hover-color: #436b13;
+  --nav-mobile-background-color: #e7ebdf;
+  --nav-dropdown-background-color: #e7ebdf;
+  --nav-dropdown-color: #37422f;
+  --nav-dropdown-hover-color: #436b13;
+  --nav-link-bg: #e7ebdf;
+  --nav-link-active-bg: #436b13;
+  --nav-link-border: #cbd3c0;
+  --hero-overlay: rgba(243,245,239,.8);
+  --hero-fade-color: #f3f5ef;
+  --shadow-soft: 0 4px 16px rgba(32,40,27,.06);
+  --shadow-card: 0 8px 24px rgba(32,40,27,.08);
+  --shadow-card-hover: 0 14px 32px rgba(32,40,27,.12);
+}
+html, body { background-color: var(--background-color); color: var(--default-color); }
+::selection { background: var(--secondary-color); color: var(--contrast-color); }
+:is(.project-report,.orbit-case) :is(a,button,summary):focus-visible {
+  outline: 2px solid var(--secondary-color); outline-offset: 4px;
+}
+@media screen {
+  :is(.project-report,.orbit-case) :is(.case-nav,.case-footer,.case-toc) { background-color: var(--background-color); }
+  :is(.project-report,.orbit-case) :is(.case-tags span,.case-note,.case-callout,.part-facts,.formula-text,.equation,details) {
+    background-color: var(--surface-color); border-color: var(--border-color);
+  }
+  :is(.project-report,.orbit-case) .case-tags span { color: var(--default-color); }
+  :is(.project-report,.orbit-case) :is(.case-button,.theme-toggle-fixed,.view-report-btn) {
+    background: var(--secondary-color); color: var(--contrast-color); border-color: var(--secondary-color);
+  }
+  :is(.project-report,.orbit-case) .case-button:hover {
+    background: color-mix(in srgb,var(--secondary-color) 85%,var(--heading-color));
+    color: var(--contrast-color);
+  }
+  :is(.project-report,.orbit-case) .table-wrap { background: var(--background-color); border-color: var(--border-color); }
+  :is(.project-report,.orbit-case) th { background: var(--surface-color); color: var(--heading-color); }
+  :is(.project-report,.orbit-case) td { color: var(--default-color); border-color: var(--border-color); }
+  :is(.project-report,.orbit-case) code { color: var(--secondary-color); }
+  :is(.project-report,.orbit-case) pre { background: var(--surface-color); color: var(--default-color); border-color: var(--border-color); }
+  :is(.project-report,.orbit-case) main figure img,
+  :is(.project-report,.orbit-case) #view figure img,
+  :is(.project-report,.orbit-case) #drawing figure img,
+  :is(.project-report,.orbit-case) video { background: var(--surface-color); border-color: var(--border-color); }
+  :is(.project-report,.orbit-case) .reading-progress-bar { background: var(--secondary-color); }
+}
+@media print {
+  :root, :root[data-theme] {
+    --background-color:#fff; --surface-color:#f2f4ef; --heading-color:#20281b;
+    --default-color:#20281b; --secondary-text-color:#46523e; --border-color:#b9c2ae;
+    --primary-color:#436b13; --secondary-color:#436b13; --accent-color:#436b13; --contrast-color:#fff;
+  }
+}
