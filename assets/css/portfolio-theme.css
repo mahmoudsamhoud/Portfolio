@@ -1,58 +1,43 @@
-/* Shared brand colors for the portfolio, reports, and project summaries. */
+/* Hallmark · shape: kept · genre: modern-minimal · theme: Console (deal 3/3) · redesign: restyle
+ * hero: kept · nav: kept · footer: kept · imagery: original engineering projects · signature: engineering studies · console: graphite + paper
+ * axes: dark/grotesk-sans/chromatic-amber · modes: light+dark · v2.0.0 */
+/* Hallmark · critique: prioritize legible engineering reports; preserve original plot colors and requested interface motion. */
+@import url("hallmark/tokens.css");
+@import url("hallmark/base.css");
 :root, :root[data-theme="dark"] {
-  --background-color: #10120f;
-  --surface-color: #191c17;
-  --heading-color: #f1f2e9;
-  --default-color: #d3d7cc;
-  --secondary-text-color: #a4ac9c;
-  --border-color: #32382d;
-  --primary-color: #c4f269;
-  --secondary-color: #c4f269;
-  --accent-color: #c4f269;
-  --contrast-color: #10120f;
-  --nav-color: #d3d7cc;
-  --nav-hover-color: #c4f269;
-  --nav-mobile-background-color: #191c17;
-  --nav-dropdown-background-color: #191c17;
-  --nav-dropdown-color: #d3d7cc;
-  --nav-dropdown-hover-color: #c4f269;
-  --nav-link-bg: #191c17;
-  --nav-link-active-bg: #c4f269;
-  --nav-link-border: #32382d;
-  --hero-overlay: rgba(16,18,15,.75);
-  --hero-fade-color: #10120f;
-  --shadow-soft: 0 4px 16px rgba(0,0,0,.12);
-  --shadow-card: 0 8px 24px rgba(0,0,0,.16);
-  --shadow-card-hover: 0 14px 32px rgba(0,0,0,.2);
-  --default-font: "Inter", system-ui, sans-serif;
-  --heading-font: "Space Grotesk", "Inter", system-ui, sans-serif;
-  --nav-font: "Inter", system-ui, sans-serif;
+  --background-color: var(--color-paper);
+  --surface-color: var(--color-paper-2);
+  --heading-color: var(--color-ink);
+  --default-color: var(--color-ink-2);
+  --secondary-text-color: var(--color-muted);
+  --border-color: var(--color-rule);
+  --primary-color: var(--color-accent);
+  --secondary-color: var(--color-accent);
+  --accent-color: var(--color-accent);
+  --contrast-color: var(--color-accent-ink);
+  --nav-color: var(--color-ink-2);
+  --nav-hover-color: var(--color-accent);
+  --nav-mobile-background-color: var(--color-paper-2);
+  --nav-dropdown-background-color: var(--color-paper-2);
+  --nav-dropdown-color: var(--color-ink-2);
+  --nav-dropdown-hover-color: var(--color-accent);
+  --nav-link-bg: var(--color-paper-2);
+  --nav-link-active-bg: var(--color-accent);
+  --nav-link-border: var(--color-rule);
+  --hero-fade-color: var(--color-paper);
+  --default-font: var(--font-body);
+  --heading-font: var(--font-display);
+  --nav-font: var(--font-body);
+  --shadow-soft:none; --shadow-card:none; --shadow-card-hover:none;
+  --hero-overlay:color-mix(in srgb,var(--color-paper) 85%,transparent);
 }
 :root[data-theme="light"] {
-  --background-color: #f3f5ef;
-  --surface-color: #e7ebdf;
-  --heading-color: #20281b;
-  --default-color: #37422f;
-  --secondary-text-color: #56624d;
-  --border-color: #cbd3c0;
-  --primary-color: #436b13;
-  --secondary-color: #436b13;
-  --accent-color: #436b13;
-  --contrast-color: #ffffff;
-  --nav-color: #37422f;
-  --nav-hover-color: #436b13;
-  --nav-mobile-background-color: #e7ebdf;
-  --nav-dropdown-background-color: #e7ebdf;
-  --nav-dropdown-color: #37422f;
-  --nav-dropdown-hover-color: #436b13;
-  --nav-link-bg: #e7ebdf;
-  --nav-link-active-bg: #436b13;
-  --nav-link-border: #cbd3c0;
-  --hero-overlay: rgba(243,245,239,.8);
-  --hero-fade-color: #f3f5ef;
-  --shadow-soft: 0 4px 16px rgba(32,40,27,.06);
-  --shadow-card: 0 8px 24px rgba(32,40,27,.08);
-  --shadow-card-hover: 0 14px 32px rgba(32,40,27,.12);
+  color-scheme:light;
+  --color-paper:oklch(98% 0.006 85); --color-paper-2:oklch(94% 0.008 85); --color-paper-3:oklch(91% 0.008 85);
+  --color-ink:oklch(19% 0.010 60); --color-ink-2:oklch(30% 0.010 60); --color-muted:oklch(45% 0.012 60);
+  --color-rule:oklch(80% 0.009 85); --color-rule-2:oklch(62% 0.012 85);
+  --color-accent:oklch(47% 0.11 65); --color-accent-ink:oklch(98% 0.006 85); --color-accent-soft:oklch(91% 0.04 80);
+  --color-focus:var(--color-accent); --color-cool:oklch(46% 0.12 250); --color-cool-soft:oklch(92% 0.025 245);
 }
 html, body { background-color: var(--background-color); color: var(--default-color); }
 ::selection { background: var(--secondary-color); color: var(--contrast-color); }
@@ -90,3 +75,36 @@ html, body { background-color: var(--background-color); color: var(--default-col
     --primary-color:#436b13; --secondary-color:#436b13; --accent-color:#436b13; --contrast-color:#fff;
   }
 }
+
+/* Console controls and type, shared by the portfolio and its reports. */
+body,button,input,textarea,select { font-family:var(--default-font); }
+h1,h2,h3,h4 { font-family:var(--heading-font); font-weight:500; }
+.index-page .hero h1 { letter-spacing:-.045em; }
+.index-page .hero-statement em,.muted-heading,.name-dot { color:var(--heading-color); font-style:normal; }
+.index-page .hero .hero-kicker { font-size:14px; letter-spacing:0; text-transform:none; }
+.index-page .brand-caption { letter-spacing:0; font-size:12px; }
+.index-page .section-eyebrow { letter-spacing:0; font-size:14px; color:var(--secondary-text-color); }
+.index-page .hero-location { font:400 13px/1.5 var(--default-font); letter-spacing:0; }
+.index-page .project-index { font-size:13px; letter-spacing:0; color:var(--color-cool); }
+.index-page .hero .hero-description,.index-page .portfolio-item .portfolio-info p { font-size:16px; }
+.index-page .portfolio-header { transition:none; }
+.index-page .header-theme,.index-page .portfolio-filters li { border-radius:var(--radius-pill); }
+.index-page .project-media { border-radius:var(--radius-card); }
+.index-page .primary-button { color:var(--contrast-color); border-radius:var(--radius-pill); }
+.index-page .primary-button:hover { color:var(--contrast-color); box-shadow:none; }
+.index-page .portfolio-filters li:is(:hover,.filter-active),.index-page .project-media::after { color:var(--contrast-color); }
+.index-page .portfolio-item:is(:hover,:focus-visible) .project-open { color:var(--contrast-color); box-shadow:none; }
+.index-page .availability > span { display:none; }
+.index-page .resume-item { transition:border-color .22s; }
+.index-page .resume-item:hover { padding-left:20px; }
+:is(.project-report,.orbit-case) .case-hero h1 { font-weight:500; letter-spacing:-.035em; }
+:is(.project-report,.orbit-case) :is(.case-kicker,.case-toc p) { letter-spacing:0; text-transform:none; font-size:14px; font-weight:500; }
+:is(.project-report,.orbit-case) .case-tags span { border-radius:4px; font-size:14px; }
+:is(.project-report,.orbit-case) :is(.case-button,.theme-toggle-fixed) { border-radius:var(--radius-pill); box-shadow:none; }
+:is(.project-report,.orbit-case) :is(.formula-text,.equation,pre,code) { font-family:var(--font-outlier); }
+:is(.project-report,.orbit-case) :is(code,.formula-text,.equation) { color:var(--color-cool); }
+:is(.project-report,.orbit-case) .case-stats dt { font-family:var(--font-outlier); font-weight:500; }
+:is(.project-report,.orbit-case) :is(th,td) { font-variant-numeric:tabular-nums; }
+
+:root[data-theme] { --default-font:var(--font-body); --heading-font:var(--font-display); --nav-font:var(--font-body); }
+.index-page .hero h1,.index-page .section-title h2,.index-page .portfolio-item .portfolio-info h4 { font-weight:500; }

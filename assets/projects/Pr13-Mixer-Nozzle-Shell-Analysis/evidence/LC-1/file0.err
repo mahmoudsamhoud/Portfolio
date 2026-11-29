@@ -1,0 +1,70 @@
+/COM,ANSYS RELEASE 2024 R1           BUILD 24.1      UP20231106       22:36:54
+
+ *** WARNING ***                         CP =       0.891   TIME= 22:36:55
+ -1 is not a recognized PREP7 command, abbreviation, or macro.           
+  This command will be ignored.                                          
+
+ *** WARNING ***                         CP =      16.969   TIME= 22:37:04
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** WARNING ***                         CP =      18.781   TIME= 22:37:05
+ SOLID185 wedges are recommended only in regions of relatively low       
+ stress gradients.                                                       
+
+ *** WARNING ***                         CP =      18.938   TIME= 22:37:06
+ Meshes made up of 10 percent or more of SOLID185 tetrahedra are not     
+ recommended.                                                            
+
+ *** WARNING ***                         CP =      26.016   TIME= 22:37:11
+ Material number 19 (used by element 1639286) should normally have at    
+ least one MP or one TB type command associated with it.  Output of      
+ energy by material may not be available.                                
+
+ *** WARNING ***                         CP =      49.641   TIME= 22:37:29
+ Node 6503 connects both contact element 1241176 and target element      
+ 1249447.  Please check the model carefully.                             
+
+ *** WARNING ***                         CP =      51.516   TIME= 22:37:31
+ Overconstraint may occur for Lagrange multiplier or MPC based contact   
+ algorithm.                                                              
+
+ *** WARNING ***                         CP =      51.516   TIME= 22:37:31
+ Certain contact elements (for example 1262336 & 1243152) overlap with   
+ other.                                                                  
+
+ *** WARNING ***                         CP =      51.516   TIME= 22:37:31
+ Certain nodes (for example 6503) appear in both sides of contact and    
+ target surface.                                                         
+
+ *** WARNING ***                         CP =      76.984   TIME= 22:37:50
+ Node 6503 connects both contact element 1241176 and target element      
+ 1249447.  Please check the model carefully.                             
+
+ *** WARNING ***                         CP =      79.078   TIME= 22:37:52
+ Overconstraint may occur for Lagrange multiplier or MPC based contact   
+ algorithm.                                                              
+
+ *** WARNING ***                         CP =      79.078   TIME= 22:37:52
+ Certain contact elements (for example 1262336 & 1243152) overlap with   
+ other.                                                                  
+
+ *** WARNING ***                         CP =      79.078   TIME= 22:37:52
+ Certain nodes (for example 6503) appear in both sides of contact and    
+ target surface.                                                         
+
+ *** WARNING ***                         CP =      79.094   TIME= 22:37:52
+ Node 6503 connects both contact element 1241176 and target element      
+ 1249447.  Please check the model carefully.                             
+
+ *** WARNING ***                         CP =     108.969   TIME= 22:38:14
+ Node 6503 connects both contact element 1241176 and target element      
+ 1249447.  Please check the model carefully.                             
+
+ *** WARNING ***                         CP =     110.203   TIME= 22:38:15
+ Node 4519 connects both contact element 1357742 and target element      
+ 1450612.  Please check the model carefully.                             
+
+ *** WARNING ***                         CP =     110.219   TIME= 22:38:15
+ Node 6503 connects both contact element 1241176 and target element      
+ 1249447.  Please check the model carefully.                             

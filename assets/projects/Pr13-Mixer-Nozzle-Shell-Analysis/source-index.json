@@ -1,0 +1,262 @@
+[
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\Rev.0\\F-9030\\F-9030_Mechanical Study Report.pdf",
+    "asset": "source-documents/F-9030-Mechanical-Study-Rev0.txt",
+    "bytes": 509892,
+    "sha256": "ca16fdf3e6d1034b3f249cb81ea7ff42f64e96fb3717bf95799948466c54d1ee",
+    "note": "Text extracted from source PDF; layout and drawing graphics are not preserved. Original remains outside portfolio."
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\Data\\25008963-001 rev B.pdf",
+    "asset": "source-documents/Mixer-Vendor-RevB-reference-only.txt",
+    "bytes": 174160,
+    "sha256": "1b73fad8ce608e0c1afc3ddd8b1f4a83e800db89a88f8de2fd5f4b2667b826c8",
+    "note": "Text extracted from source PDF; layout and drawing graphics are not preserved. Original remains outside portfolio."
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS\\MECH\\CAERep.xml",
+    "asset": "evidence/LC-1/CAERep.xml",
+    "bytes": 34168,
+    "sha256": "2202a54f3636c0cd0c7f5f3fb979de9726774191265132fe6d6f7160e07984b3"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS\\MECH\\CAERepOutput.xml",
+    "asset": "evidence/LC-1/CAERepOutput.xml",
+    "bytes": 2777,
+    "sha256": "45929db226afc06cdc741026b5574d533873fafed9e475ea09a97cb4a4070c63"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS\\MECH\\solve.out",
+    "asset": "evidence/LC-1/solve.out",
+    "bytes": 73277,
+    "sha256": "ad4d939d8771b8e2c6edc4e2af0bdaeb8fe338c174105c58bd4a41fb3f60a030"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS\\MECH\\file0.err",
+    "asset": "evidence/LC-1/file0.err",
+    "bytes": 4031,
+    "sha256": "3d18baa3035d6dcbd2cef538ae3a9aed1af2e74a12d0017b007edcb45848bcfa"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS\\MECH\\MatML.xml",
+    "asset": "evidence/LC-1/MatML.xml",
+    "bytes": 29060,
+    "sha256": "8a323d1c23772ce5cba04c366c3fd157464c5e0b347356e185a49591d4e7fc4b"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-1\\Deformation Region 2.png",
+    "asset": "figures/LC-1/Deformation Region 2.png",
+    "bytes": 47747,
+    "sha256": "e7e06ae0fd2ecab966d2ea2660c642caf3f81d8b58624e218b00f6124e95e24f"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-1\\Maximum Deformation Region 1.png",
+    "asset": "figures/LC-1/Maximum Deformation Region 1.png",
+    "bytes": 78715,
+    "sha256": "bf6c45e95beefd2f070c45d56adb1e385931f005ae7d78db3f70fd3238eade20"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-1\\Maximum Deformation.png",
+    "asset": "figures/LC-1/Maximum Deformation.png",
+    "bytes": 59433,
+    "sha256": "4f08b100a89d86086f88e7c8ee4b89f1ef59f8f6231bbb4ab220f75875440832"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-1\\Maximum Stress Point.png",
+    "asset": "figures/LC-1/Maximum Stress Point.png",
+    "bytes": 31178,
+    "sha256": "738f3f6145ee9a58662d3060fb0c8f86c615f156645af8cc7da569706f9218cc"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-1\\Maximum Stress.png",
+    "asset": "figures/LC-1/Maximum Stress.png",
+    "bytes": 23892,
+    "sha256": "3105a9a19fbcea37b2227022070ab154734cd38d37a5bcf9d44e04ca344daae5"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-1\\MECH\\CAERep.xml",
+    "asset": "evidence/LC-2/CAERep.xml",
+    "bytes": 34178,
+    "sha256": "3a0100fed7297fad80e73f937eb40df21dccdeeebd20b0e0b608c7d7e99c2225"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-1\\MECH\\CAERepOutput.xml",
+    "asset": "evidence/LC-2/CAERepOutput.xml",
+    "bytes": 2761,
+    "sha256": "0b419b6a54a71e1a9686636940934b0b0f4111592330645dfa67c6348d9d1627"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-1\\MECH\\solve.out",
+    "asset": "evidence/LC-2/solve.out",
+    "bytes": 73427,
+    "sha256": "cc31ba690fdd9294fb6ebc57673c4cbd1b57c7f306e8e4bddade84dca761e767"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-1\\MECH\\file0.err",
+    "asset": "evidence/LC-2/file0.err",
+    "bytes": 4481,
+    "sha256": "91b1e9cbad77ad7567d5877446f7877d6726612573603ab0039678c59c9ab175"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-1\\MECH\\MatML.xml",
+    "asset": "evidence/LC-2/MatML.xml",
+    "bytes": 29060,
+    "sha256": "8a323d1c23772ce5cba04c366c3fd157464c5e0b347356e185a49591d4e7fc4b"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-2\\maximum deformation Region 01.png",
+    "asset": "figures/LC-2/maximum deformation Region 01.png",
+    "bytes": 53454,
+    "sha256": "db36029aa4ffafe777217ea01b913bb323c9b3535626cbd5cfc1ab1f8ff72f7d"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-2\\maximum deformation Region 02.png",
+    "asset": "figures/LC-2/maximum deformation Region 02.png",
+    "bytes": 72124,
+    "sha256": "ee3a21abbd697244f1ad0cb3f1bc9d69ec8564ce5430be6bd7c9dc67d628246a"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-2\\Maximum Deformation.png",
+    "asset": "figures/LC-2/Maximum Deformation.png",
+    "bytes": 83451,
+    "sha256": "6ecf4e614211ece7823a5687b887095b0d81dfa8db37726dcf03cfb0f99952dc"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-2\\Maximum Stress Region.png",
+    "asset": "figures/LC-2/Maximum Stress Region.png",
+    "bytes": 77110,
+    "sha256": "b9167af4f735c31a9934993a630640736c82d0466dcf7d7655bc4cbfd66a9d80"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-2\\Maximum Stress.png",
+    "asset": "figures/LC-2/Maximum Stress.png",
+    "bytes": 42018,
+    "sha256": "7a68200e6119afb8b6d80ced12054107bb76af44cc9f804abc8c1de22ccecbf3"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-2\\MECH\\CAERep.xml",
+    "asset": "evidence/LC-3/CAERep.xml",
+    "bytes": 34178,
+    "sha256": "01f1d2f3bec62e1ebf29ee99496098351a97e331f7406e6d5da2305abfbe70a1"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-2\\MECH\\CAERepOutput.xml",
+    "asset": "evidence/LC-3/CAERepOutput.xml",
+    "bytes": 2761,
+    "sha256": "f2ec8700c230c356f985562c47ad90d645c06936c8978de3b4ac8ca332f8ea0e"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-2\\MECH\\solve.out",
+    "asset": "evidence/LC-3/solve.out",
+    "bytes": 73126,
+    "sha256": "bf9c603255cdd0d78ca88095a95f90fde7cbf4567c1dea3c148bdf590fdf1951"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-2\\MECH\\file0.err",
+    "asset": "evidence/LC-3/file0.err",
+    "bytes": 3803,
+    "sha256": "909eefd3a8a6b5ce14f12cb21e39cf6a46ec784da6602f87cca04894362337a5"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-2\\MECH\\MatML.xml",
+    "asset": "evidence/LC-3/MatML.xml",
+    "bytes": 29060,
+    "sha256": "8a323d1c23772ce5cba04c366c3fd157464c5e0b347356e185a49591d4e7fc4b"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-3\\maximum deformation Region 01.png",
+    "asset": "figures/LC-3/maximum deformation Region 01.png",
+    "bytes": 73887,
+    "sha256": "6334212b91ef446924510b67cf01c8aa26172b9830d8ee4eeefd71bd632212c1"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-3\\maximum deformation Region 02.png",
+    "asset": "figures/LC-3/maximum deformation Region 02.png",
+    "bytes": 86163,
+    "sha256": "ab6c206779cca48d23d774e970d1479c3b7a1ed1d6c0d96d656099712e80677e"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-3\\Maximum Deformation.png",
+    "asset": "figures/LC-3/Maximum Deformation.png",
+    "bytes": 83223,
+    "sha256": "3ef091a38bff02d6632c08a5e5e06923a1402370cf3985a2e243d40a1895c09c"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-3\\Maximum Stress Region.png",
+    "asset": "figures/LC-3/Maximum Stress Region.png",
+    "bytes": 32734,
+    "sha256": "ff568a1843cfbbcd14dcd96573d9da5d569dda030021ce1aafc45fb8975a6d36"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-3\\Maximum Stress.png",
+    "asset": "figures/LC-3/Maximum Stress.png",
+    "bytes": 24103,
+    "sha256": "7ba9e092da31401095edf874ca28830fb5861af4be3337208fa5909c8060e929"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-3\\MECH\\CAERep.xml",
+    "asset": "evidence/LC-4/CAERep.xml",
+    "bytes": 34178,
+    "sha256": "fd0b907dc2af2725a1932c67abbffc99e739c8cba375dfab993850b1842dd5dc"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-3\\MECH\\CAERepOutput.xml",
+    "asset": "evidence/LC-4/CAERepOutput.xml",
+    "bytes": 2761,
+    "sha256": "1afd5d16a5e5601067bd0c2f255e241f264602e3fe04b152c1bc4c043ffe0c3d"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-3\\MECH\\solve.out",
+    "asset": "evidence/LC-4/solve.out",
+    "bytes": 73127,
+    "sha256": "97ee3d4be2c0338841883c68e3f8cb5be786fbd516925238931f56957923a050"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-3\\MECH\\file0.err",
+    "asset": "evidence/LC-4/file0.err",
+    "bytes": 3803,
+    "sha256": "9d321af4ef60e8d9bee408b417e2efbe34722968c6f7b73bf83b298c91b9f3bb"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\NozzleMixerAnalysis_files\\dp0\\SYS-3\\MECH\\MatML.xml",
+    "asset": "evidence/LC-4/MatML.xml",
+    "bytes": 29060,
+    "sha256": "8a323d1c23772ce5cba04c366c3fd157464c5e0b347356e185a49591d4e7fc4b"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-4\\maximum deformation Region 01.png",
+    "asset": "figures/LC-4/maximum deformation Region 01.png",
+    "bytes": 101315,
+    "sha256": "421175dda1741a7e80ff15a4b4bee8758e3de384914e5c0e284a056bb08880cc"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-4\\maximum deformation Region 02.png",
+    "asset": "figures/LC-4/maximum deformation Region 02.png",
+    "bytes": 153339,
+    "sha256": "fc020aa9d2dcd2107301a139589d355af89c4411aa49c7de3c56628f78d9cc1a"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-4\\Maximum Deformation.png",
+    "asset": "figures/LC-4/Maximum Deformation.png",
+    "bytes": 80042,
+    "sha256": "e807b14d6019cfe35cc64b2ebe21e386d6dbb3a8082311c4f93b9b4c06114747"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-4\\Maximum Stress Region.png",
+    "asset": "figures/LC-4/Maximum Stress Region.png",
+    "bytes": 37080,
+    "sha256": "dfa7b23fe593574392d5cadebe20b024814d171fd54c7f0ed2cd7d941758df7e"
+  },
+  {
+    "source": "E:\\ENPPI\\TankMixerUpgrade\\ANSYS\\Analysis\\LC-4\\Maximum Stress.png",
+    "asset": "figures/LC-4/Maximum Stress.png",
+    "bytes": 36880,
+    "sha256": "7664a10e01bd29de084aece44daec0b5650887463641eb661c28de33d91e12b6"
+  },
+  {
+    "source": "D:\\Portfolio\\tmp\\mixer-report\\mesh-evidence.json",
+    "asset": "evidence/mesh-evidence.json",
+    "bytes": 3757,
+    "sha256": "ee1662785c74437fe06a84add1e6fe5a7a291e55d67a6ba651200a1d64152766"
+  }
+]

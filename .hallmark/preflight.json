@@ -1,0 +1,23 @@
+{
+  "scanned": "2026-11-28",
+  "findings": {
+    "framework": "Static HTML, Bootstrap, shared CSS",
+    "fonts": "Inter and Space Grotesk replaced with Host Grotesk and Atkinson Hyperlegible Mono",
+    "palette": "Console graphite/amber with paper light mode",
+    "motion": "Existing motion.js interactions retained by user request"
+  },
+  "preserve": [
+    "section order",
+    "three-column responsive project grid",
+    "12 projects",
+    "17 reports and summaries",
+    "slogan",
+    "links and script hooks",
+    "original image colors"
+  ],
+  "introduce": [
+    "Console tokens",
+    "shared typography",
+    "consistent controls"
+  ]
+}
