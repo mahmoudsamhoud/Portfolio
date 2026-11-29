@@ -1,41 +1,38 @@
-<!doctype html><html lang="en" data-default-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mixer Nozzle-to-Shell Analysis | Mahmoud Samhoud</title><meta name="description" content="F-9030 mixer junction analysis: four Rev. 0 load cases with an 8 kN support lug, retained ANSYS results, contact review and mesh sensitivity."><script src="../../js/theme-init.js"></script><link rel="stylesheet" href="../../css/main.css"><link rel="stylesheet" href="../../css/project-report.css"><link rel="stylesheet" href="../../css/portfolio-theme.css"><style>.case-hero{margin:0 auto;padding:70px 40px 45px}.case-toc a{font-size:14px;letter-spacing:0}.case-section th{font-size:14px}.case-section figcaption{font-size:14px}.case-kicker{font-size:14px}.case-nav{flex-wrap:wrap}.case-section img{max-width:100%;height:auto}.case-section p{overflow-wrap:anywhere}td,th{padding:10px}.table-wrap{overflow:auto}figure{margin:20px 0}figcaption{font-size:.9rem}</style></head><body class="project-report"><a class="skip-link" href="#s0">Skip to report</a><nav class="case-nav"><a href="../../../index.html">Portfolio</a> · <a href="load-cases.csv">Load-case CSV</a></nav><header class="case-hero"><p class="case-kicker">F-9030 · Static structural analysis</p><h1>Mixer nozzle-to-shell junction</h1><p class="case-lead">Four load cases trace the combined response of a tank shell, mixer nozzle and support lug. The study records the saved ANSYS results and the checks still needed for engineering acceptance.</p><div class="case-tags"><span>Static structural FEA</span><span>Rev. 0 loads</span><span>8 kN lug force</span></div><dl class="case-stats"><div><dt>4</dt><dd>Retained load cases</dd></div><div><dt>70.072 MPa</dt><dd>Highest displayed stress · LC-4</dd></div><div><dt>0.57358 mm</dt><dd>Largest displacement · LC-2</dd></div><div><dt>950,479</dt><dd>Solid elements</dd></div></dl></header><main class="case-layout"><aside class="case-toc"><nav>
+<!doctype html><html lang="en" data-default-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mixer Nozzle-to-Shell Analysis | Mahmoud Samhoud</title><meta name="description" content="F-9030 mixer junction analysis: four Rev. 0 load cases with an 8 kN support lug, retained ANSYS results, contact review and mesh definition."><script src="../../js/theme-init.js"></script><link rel="stylesheet" href="../../css/main.css"><link rel="stylesheet" href="../../css/project-report.css"><link rel="stylesheet" href="../../css/portfolio-theme.css"><style>.case-hero{margin:0 auto;padding:70px 40px 45px}.case-toc a{font-size:14px;letter-spacing:0}.case-section th{font-size:14px}.case-section figcaption{font-size:14px}.case-kicker{font-size:14px}.case-nav{flex-wrap:wrap}.case-section img{max-width:100%;height:auto}.case-section p{overflow-wrap:anywhere}td,th{padding:10px}.table-wrap{overflow:auto}figure{margin:20px 0}figcaption{font-size:.9rem}</style></head><body class="project-report"><a class="skip-link" href="#s0">Skip to report</a><nav class="case-nav"><a href="../../../index.html">Portfolio</a></nav><header class="case-hero"><p class="case-kicker">F-9030 · Static structural analysis</p><h1>Mixer nozzle-to-shell junction</h1><p class="case-lead">Four load cases trace the combined response of a tank shell, mixer nozzle and support lug. The study records the saved ANSYS results and the checks still needed for engineering acceptance.</p><div class="case-tags"><span>Static structural FEA</span><span>Rev. 0 loads</span><span>8 kN lug force</span></div><dl class="case-stats"><div><dt>4</dt><dd>Retained load cases</dd></div><div><dt>70.072 MPa</dt><dd>Highest displayed stress · LC-4</dd></div><div><dt>0.57358 mm</dt><dd>Largest displacement · LC-2</dd></div><div><dt>950,479</dt><dd>Solid elements</dd></div></dl></header><main class="case-layout"><aside class="case-toc"><nav>
 <p><a href="#s0">1. Scope and retained outcome</a></p>
 <p><a href="#s1">2. Four load cases</a></p>
 <p><a href="#s2">3. Model, connections and boundary conditions</a></p>
-<p><a href="#s3">4. Mesh and lost convergence study</a></p>
+<p><a href="#s3">4. Mesh</a></p>
 <p><a href="#s4">5. Results: LC-1 and LC-2</a></p>
 <p><a href="#s5">6. Results: LC-3 and LC-4</a></p>
 <p><a href="#s6">7. Verification and interpretation</a></p>
-<p><a href="#s7">8. Source register and reproducibility</a></p>
+
 </nav></aside><article>
 <section id="s0" class="case-section"><h2>1. Scope and retained outcome</h2>
 <p>F-9030 tank mixer nozzle-to-shell junction and support lug. Documentation of the four retained ANSYS static structural solutions, using the Rev. 0 nozzle load basis and an 8,000 N lug force in every case. Prepared 30 November 2026. Status: documented results with verification items open; this is not a design acceptance certificate.</p>
 <p>LC-4 has the highest displayed equivalent stress, 70.072 MPa. LC-2 has the largest displayed total deformation, 0.57358 mm. The displayed maximum-stress markers lie near the lug attachment. These values are transcribed from the retained result images, not independently recalculated from the binary result files.</p>
 <div class="table-wrap"><table><tr><th>Case</th><th>Workbench folder</th><th>Max. equivalent stress (MPa)</th><th>Max. total deformation (mm)</th></tr><tr><td>LC-1</td><td>SYS</td><td>68.108</td><td>0.42186</td></tr><tr><td>LC-2</td><td>SYS-1</td><td>69.239</td><td>0.57358</td></tr><tr><td>LC-3</td><td>SYS-2</td><td>66.978</td><td>0.43702</td></tr><tr><td>LC-4</td><td>SYS-3</td><td>70.072</td><td>0.51617</td></tr></table></div>
 <p>Source basis: the original F-9030 Mechanical Study Report (Rev. 0), the four current solver decks and logs, model XML and saved result images. Vendor Rev. B is retained only as a revision reference: its different loads have not been substituted. The original NozzlePRO study and this shell/nozzle/lug model are not identical models.</p>
-<p>All ANSYS source case files were read only. No mesh, contact, boundary condition, load, solution or Workbench project was changed and no new analysis was run. The copied evidence and report are stored separately under assets/projects.</p>
+
 </section>
 <section id="s1" class="case-section"><h2>2. Four load cases</h2>
 <p>The table records signed nozzle forces and moments in the local nozzle coordinate system. The solver deck uses N and mm; moments below are converted from Nmm to Nm. Case mapping is SYS, SYS-1, SYS-2 and SYS-3 respectively.</p>
 <div class="table-wrap"><table><tr><th>Case</th><th>Combination*</th><th>Fx (N)</th><th>Fy (N)</th><th>Fz (N)</th><th>Mx (Nm)</th><th>My (Nm)</th><th>Mz (Nm)</th></tr><tr><td>LC-1</td><td>Sustained</td><td>-6762</td><td>0</td><td>4530</td><td>622</td><td>3492</td><td>0</td></tr><tr><td>LC-2</td><td>Additive</td><td>-11892</td><td>2535</td><td>11595</td><td>2532</td><td>8189</td><td>1267</td></tr><tr><td>LC-3</td><td>Full reversal</td><td>-1632</td><td>-2535</td><td>-2535</td><td>-1288</td><td>-1205</td><td>-1267</td></tr><tr><td>LC-4</td><td>Torsional cross</td><td>-11892</td><td>-2535</td><td>11595</td><td>2532</td><td>8189</td><td>-1267</td></tr></table></div>
 <p>*Combination descriptions are documentation labels for the signed vectors. LC-2 adds the Rev. 0 dynamic vector to the sustained vector; LC-3 reverses it; LC-4 reverses the transverse force and torsional moment relative to LC-2. These are discrete combinations, not a demonstrated envelope of every independent load sign.</p>
-<p>Every case also applies the same distributed surface force at the support lug in MixerSupport_CS: Fx = +4,000 N, Fy = 0 N, Fz = -6,928.2 N. Its magnitude is approximately 8,000 N, at 30 degrees to the downward local Z direction. The saved object is a surface Force, not a bearing-load object. The CSV preserves both nozzle and lug vectors.</p>
+<p>Every case also applies the same distributed surface force at the support lug in MixerSupport_CS: Fx = +4,000 N, Fy = 0 N, Fz = -6,928.2 N. Its magnitude is approximately 8,000 N, at 30 degrees to the downward local Z direction. The saved object is a surface Force, not a bearing-load object.</p>
 <p>The local nozzle and lug axes are rotated approximately 10 degrees about global Z. The nozzle coordinate origin is (13,404.855, 31.605, 761.997) mm. The rigid MPC remote point is at local (634, 0, 0) mm, global approximately (14,029.223, 141.698, 761.997) mm.</p>
 <p>Load-reference check: shifting the force through the 0.634 m local X offset adds r x F = (0, -0.634 Fz, +0.634 Fy) Nm at the coordinate origin. Confirm whether the Rev. 0 moments are specified at the flange or at this remote point before calling the model an exact reproduction. A duplicated lever arm can change the junction moment substantially.</p>
 </section>
 <section id="s2" class="case-section"><h2>3. Model, connections and boundary conditions</h2>
-<p>The retained model contains a shell segment, nozzle, reinforcement and lug-related geometry. It is a solid-element representation, despite the component name Shell. The solver uses linear SOLID185 elements, small-deformation static analysis, one load step and weak springs off. The retained deck gives E = 203,409 MPa, Poisson ratio = 0.30 and density = 7,850 kg/m3. Material definitions are retained in MatML.xml; no temperature-dependent acceptance calculation is made here.</p>
+<p>The retained model contains a shell segment, nozzle, reinforcement and lug-related geometry. It is a solid-element representation, despite the component name Shell. The solver uses linear SOLID185 elements, small-deformation static analysis, one load step and weak springs off. The retained deck gives E = 203,409 MPa, Poisson ratio = 0.30 and density = 7,850 kg/m3. No temperature-dependent acceptance calculation is made here.</p>
 <p>The fixed-support component _FIXEDSU contains 1,649 nodes. Its coordinate bounds are X = 13,070.319 to 13,225.619 mm, Y = -1,849.030 to +1,849.030 mm and Z = approximately 0 to 3,990 mm. This is not a bottom-only support set: constrained nodes span the model height. Confirm the scoped cut boundaries against the intended tank continuity and check sensitivity to the shell-segment extent.</p>
 <div class="table-wrap"><table><tr><th>Saved bonded connection</th><th>Source body ID</th><th>Target body ID</th></tr><tr><td>Shell To Nozzle</td><td>975</td><td>1078</td></tr><tr><td>Nozzle to Reinf</td><td>1055</td><td>1078</td></tr><tr><td>Bonded - Shell To Multiple (1)</td><td>975</td><td>975</td></tr><tr><td>Bonded - Shell To Multiple (2)</td><td>975</td><td>975</td></tr></table></div>
 <p>All four contact objects are saved as Bonded with program-controlled formulation. Two objects reference the same source and target body ID; this and the solver warnings require a scoping review. Contact names alone do not establish correct weld load transfer. The remote point is rigid with MPC coupling.</p>
 <p>No separate vessel pressure, gravity or thermal load was identified in the retained loading definitions. Pressure and temperature stated in the original design report must not be described as applied in this ANSYS model without an explicit corresponding load. Surface tractions used to distribute the lug force are not vessel internal pressure.</p>
 </section>
-<section id="s3" class="case-section"><h2>4. Mesh and lost convergence study</h2>
+<section id="s3" class="case-section"><h2>4. Mesh</h2>
 <p>Each solution reports 318,898 nodes and 1,350,194 total elements. The deck contains 950,479 SOLID185 elements; the balance is contact/auxiliary elements. Connectivity parsing identifies 649,831 four-unique-node, 261,607 six-unique-node and 39,041 five-unique-node degenerate solids. The solid mesh is therefore dominated by linear tetrahedral shapes, not quadratic tetrahedra.</p>
-<p>The extracted node and solid-connectivity blocks have identical SHA-256 hashes in all four decks. They are four loads on one mesh, not four mesh refinements. No recoverable refinement history was found in the inspected project evidence. Actual convergence error, observed convergence order and a mesh-independent stress cannot be determined from one mesh.</p>
-<figure><a href="figures/mesh-sensitivity-estimate.png"><img src="figures/mesh-sensitivity-estimate.png" alt="Estimated sensitivity illustration only. The single dark point is retained evidence; all dashed-curve values are hypothetical, not recovered ANSYS results." loading="lazy"></a><figcaption>Estimated sensitivity illustration only. The single dark point is retained evidence; all dashed-curve values are hypothetical, not recovered ANSYS results.</figcaption></figure>
-<p>Illustration assumptions: S(N) = 70.072 [1 + a ((950479/N)^(2/3) - 1)] MPa, with a = +0.05 and -0.05. The exponent and amplitudes were selected solely to illustrate two possible trends through the same known point. They are not fitted convergence parameters, confidence bounds or acceptance limits. The plot must not be cited as a completed mesh convergence study.</p>
-<p>To replace the illustration, solve at least three systematically refined meshes with unchanged geometry, contacts, load reference and support scope. Track displacement and a consistently located structural/hot-spot stress as well as the raw peak. Record local element size, element quality, node/element counts and successive changes. A sharp attachment peak may remain singular; a stable displacement alone does not establish stress convergence.</p>
+<p>All four load cases use the same node and solid-element connectivity.</p>
 </section>
 <section id="s4" class="case-section"><h2>5. Results: LC-1 and LC-2</h2><div class="report-gallery">
 <figure><a href="figures/LC-1/Maximum Stress.png"><img src="figures/LC-1/Maximum Stress.png" alt="LC-1: retained equivalent-stress contour. Maximum 68.108 MPa." loading="lazy"></a><figcaption>LC-1: retained equivalent-stress contour. Maximum 68.108 MPa.</figcaption></figure>
@@ -55,53 +52,5 @@
 <p>A modal study is useful as a diagnostic for disconnected parts or unintended rigid-body motion. Inspect the first mode shapes and any near-zero frequencies using the intended supports and contacts. It cannot prove that a fixed boundary is physically correct or reveal every overconstraint. Boundary-extent/compliance sensitivity and static equilibrium remain necessary. No modal solution was found or performed for this documentation.</p>
 <p>Modal reference: ANSYS Mechanical APDL Structural Analysis Guide, Applying Loads and Obtaining the Solution (2025 R2), states that unconstrained directions produce rigid-body zero-frequency modes. https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/ans_str/Hlp_G_STR3_6.html</p>
 </section>
-<section id="s7" class="case-section"><h2>8. Source register and reproducibility</h2>
-<p>Primary source location: E:/ENPPI/TankMixerUpgrade/ANSYS/Analysis. Extracted text references (drawing graphics remain in the original source documents): source-documents/F-9030-Mechanical-Study-Rev0.txt (load basis and original study); source-documents/Mixer-Vendor-RevB-reference-only.txt (revision context only).</p>
-<p>For every case, evidence/LC-n contains the retained model XML, solver output, warning log and material XML. figures/LC-n contains all five original screenshots, including detail views. source-index.json lists original locations, copied file sizes and SHA-256 hashes. load-cases.csv and mesh-sensitivity-estimate.csv provide reusable tables, with hypothetical data explicitly marked.</p>
-<p>Large ds.dat and file.rst files remain at their original locations and have not been duplicated. evidence/mesh-evidence.json records the read-only mesh extraction and shared node/connectivity hash. Result values are image transcriptions; averaging settings and binary result values were not independently verified. The current report documents the saved configuration and its limitations.</p>
-</section>
-<section id="documents" class="case-section"><h2>Project documents and evidence</h2><p>Text references, original result images, load tables and compact solver records. Text extraction preserves readable content but not engineering drawing graphics. No PDFs are attached.</p><ul>
-<li><a href="source-documents/F-9030-Mechanical-Study-Rev0.txt">source-documents/F-9030-Mechanical-Study-Rev0.txt</a></li>
-<li><a href="source-documents/Mixer-Vendor-RevB-reference-only.txt">source-documents/Mixer-Vendor-RevB-reference-only.txt</a></li>
-<li><a href="evidence/LC-1/CAERep.xml">evidence/LC-1/CAERep.xml</a></li>
-<li><a href="evidence/LC-1/CAERepOutput.xml">evidence/LC-1/CAERepOutput.xml</a></li>
-<li><a href="evidence/LC-1/solve.out">evidence/LC-1/solve.out</a></li>
-<li><a href="evidence/LC-1/file0.err">evidence/LC-1/file0.err</a></li>
-<li><a href="evidence/LC-1/MatML.xml">evidence/LC-1/MatML.xml</a></li>
-<li><a href="figures/LC-1/Deformation Region 2.png">figures/LC-1/Deformation Region 2.png</a></li>
-<li><a href="figures/LC-1/Maximum Deformation Region 1.png">figures/LC-1/Maximum Deformation Region 1.png</a></li>
-<li><a href="figures/LC-1/Maximum Deformation.png">figures/LC-1/Maximum Deformation.png</a></li>
-<li><a href="figures/LC-1/Maximum Stress Point.png">figures/LC-1/Maximum Stress Point.png</a></li>
-<li><a href="figures/LC-1/Maximum Stress.png">figures/LC-1/Maximum Stress.png</a></li>
-<li><a href="evidence/LC-2/CAERep.xml">evidence/LC-2/CAERep.xml</a></li>
-<li><a href="evidence/LC-2/CAERepOutput.xml">evidence/LC-2/CAERepOutput.xml</a></li>
-<li><a href="evidence/LC-2/solve.out">evidence/LC-2/solve.out</a></li>
-<li><a href="evidence/LC-2/file0.err">evidence/LC-2/file0.err</a></li>
-<li><a href="evidence/LC-2/MatML.xml">evidence/LC-2/MatML.xml</a></li>
-<li><a href="figures/LC-2/maximum deformation Region 01.png">figures/LC-2/maximum deformation Region 01.png</a></li>
-<li><a href="figures/LC-2/maximum deformation Region 02.png">figures/LC-2/maximum deformation Region 02.png</a></li>
-<li><a href="figures/LC-2/Maximum Deformation.png">figures/LC-2/Maximum Deformation.png</a></li>
-<li><a href="figures/LC-2/Maximum Stress Region.png">figures/LC-2/Maximum Stress Region.png</a></li>
-<li><a href="figures/LC-2/Maximum Stress.png">figures/LC-2/Maximum Stress.png</a></li>
-<li><a href="evidence/LC-3/CAERep.xml">evidence/LC-3/CAERep.xml</a></li>
-<li><a href="evidence/LC-3/CAERepOutput.xml">evidence/LC-3/CAERepOutput.xml</a></li>
-<li><a href="evidence/LC-3/solve.out">evidence/LC-3/solve.out</a></li>
-<li><a href="evidence/LC-3/file0.err">evidence/LC-3/file0.err</a></li>
-<li><a href="evidence/LC-3/MatML.xml">evidence/LC-3/MatML.xml</a></li>
-<li><a href="figures/LC-3/maximum deformation Region 01.png">figures/LC-3/maximum deformation Region 01.png</a></li>
-<li><a href="figures/LC-3/maximum deformation Region 02.png">figures/LC-3/maximum deformation Region 02.png</a></li>
-<li><a href="figures/LC-3/Maximum Deformation.png">figures/LC-3/Maximum Deformation.png</a></li>
-<li><a href="figures/LC-3/Maximum Stress Region.png">figures/LC-3/Maximum Stress Region.png</a></li>
-<li><a href="figures/LC-3/Maximum Stress.png">figures/LC-3/Maximum Stress.png</a></li>
-<li><a href="evidence/LC-4/CAERep.xml">evidence/LC-4/CAERep.xml</a></li>
-<li><a href="evidence/LC-4/CAERepOutput.xml">evidence/LC-4/CAERepOutput.xml</a></li>
-<li><a href="evidence/LC-4/solve.out">evidence/LC-4/solve.out</a></li>
-<li><a href="evidence/LC-4/file0.err">evidence/LC-4/file0.err</a></li>
-<li><a href="evidence/LC-4/MatML.xml">evidence/LC-4/MatML.xml</a></li>
-<li><a href="figures/LC-4/maximum deformation Region 01.png">figures/LC-4/maximum deformation Region 01.png</a></li>
-<li><a href="figures/LC-4/maximum deformation Region 02.png">figures/LC-4/maximum deformation Region 02.png</a></li>
-<li><a href="figures/LC-4/Maximum Deformation.png">figures/LC-4/Maximum Deformation.png</a></li>
-<li><a href="figures/LC-4/Maximum Stress Region.png">figures/LC-4/Maximum Stress Region.png</a></li>
-<li><a href="figures/LC-4/Maximum Stress.png">figures/LC-4/Maximum Stress.png</a></li>
-<li><a href="evidence/mesh-evidence.json">evidence/mesh-evidence.json</a></li>
-<li><a href="mesh-sensitivity-estimate.csv">Illustrative sensitivity data (not solved)</a></li><li><a href="source-index.json">Source index and hashes</a></li></ul></section></article></main><footer class="case-footer"><a href="../../../index.html#portfolio">Back to projects</a><span>F-9030 · Retained results, verification open</span></footer></body></html>
+
+</article></main><footer class="case-footer"><a href="../../../index.html#portfolio">Back to projects</a><span>F-9030 · Retained results, verification open</span></footer></body></html>
