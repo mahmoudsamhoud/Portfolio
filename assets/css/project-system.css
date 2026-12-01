@@ -1,0 +1,203 @@
+/* Project presentation. Shared palette and type are defined in design-system.css.
+   Engineering plots, contour legends and exported drawings retain their colors. */
+@media screen {
+  :is(.project-report,.orbit-case) {
+    font-family:var(--ds-font); font-size:1rem; line-height:1.5;
+    color:var(--ds-text); background:var(--ds-bg);
+  }
+  :is(.project-report,.orbit-case) main { max-width:1280px; padding:0 32px; }
+  :is(.project-report,.orbit-case) :is(h1,h2,h3,h4) { font-family:var(--ds-font); font-weight:600; text-wrap:balance; }
+  :is(.project-report,.orbit-case) :is(p,li) { text-wrap:pretty; }
+  :is(.project-report,.orbit-case) .case-nav {
+    max-width:1216px; margin:24px auto 0; padding:16px 24px;
+    display:flex; align-items:center; justify-content:space-between; gap:24px;
+    border:1px solid var(--ds-border); border-radius:16px;
+    background:var(--ds-surface); padding-right:80px;
+  }
+  :is(.project-report,.orbit-case) .case-brand { color:var(--ds-text); font-size:1.25rem; line-height:1.4; font-weight:600; text-decoration:none; }
+  :is(.project-report,.orbit-case) .case-brand span { color:var(--ds-muted); font-size:.875rem; font-weight:400; }
+  :is(.project-report,.orbit-case) .case-nav nav { gap:24px; flex-wrap:wrap; font-size:.875rem; }
+  :is(.project-report,.orbit-case) .case-nav a { color:var(--ds-muted); text-decoration:none; }
+  :is(.project-report,.orbit-case) .case-nav a:hover { color:var(--ds-accent); }
+  :is(.project-report,.orbit-case) .theme-toggle-fixed {
+    top:36px; right:max(32px,calc((100vw - 1216px)/2 + 16px));
+    bottom:auto; width:40px; height:40px; border-radius:9999px;
+    color:var(--ds-accent); background:var(--ds-raised); border:1px solid var(--ds-border); box-shadow:none;
+  }
+  :is(.project-report,.orbit-case) .project-cover {
+    display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.95fr);
+    align-items:center; gap:48px; padding:64px 0; margin:0;
+  }
+  :is(.project-report,.orbit-case) > .project-cover { max-width:1280px; margin:0 auto; padding:64px 32px; }
+  :is(.project-report,.orbit-case) .project-cover .case-hero { margin:0; padding:0; max-width:680px; min-width:0; }
+  :is(.project-report,.orbit-case) .case-kicker {
+    color:var(--ds-accent); font-size:.875rem; line-height:1.4; letter-spacing:0;
+    text-transform:none; font-weight:500; margin:0 0 24px;
+  }
+  :is(.project-report,.orbit-case) .case-hero h1 {
+    font-size:3rem; line-height:1; letter-spacing:-.04em; margin:0 0 24px; max-width:680px;
+  }
+  :is(.project-report,.orbit-case) .case-hero h1 span {
+    display:block; font-size:1.5rem; line-height:1.3333; color:var(--ds-muted);
+    letter-spacing:-.02em; font-weight:400; margin-top:24px;
+  }
+  :is(.project-report,.orbit-case) .case-lead { color:var(--ds-muted); font-size:1rem; line-height:1.5; max-width:680px; margin:0; }
+  :is(.project-report,.orbit-case) .case-tags { gap:8px; margin-top:24px; }
+  :is(.project-report,.orbit-case) .case-tags span {
+    color:var(--ds-muted); background:var(--ds-surface); border:1px solid var(--ds-border);
+    border-radius:6px; padding:4px 8px; font-size:.875rem; line-height:1.4;
+  }
+  :is(.project-report,.orbit-case) .case-actions { gap:16px 24px; margin-top:32px; font-size:.875rem; }
+  :is(.project-report,.orbit-case) .case-button {
+    display:inline-flex; align-items:center; justify-content:center; min-height:44px;
+    padding:8px 12px; border:1px solid var(--ds-accent); border-radius:8px;
+    background:var(--ds-accent); color:var(--ds-accent-ink); font-size:.875rem; font-weight:600;
+    text-decoration:none; transition:opacity 300ms cubic-bezier(.22,1,.36,1),transform 500ms cubic-bezier(.22,1,.36,1);
+  }
+  :is(.project-report,.orbit-case) .case-button:hover { background:var(--ds-accent); color:var(--ds-accent-ink); opacity:.86; }
+  :is(.project-report,.orbit-case) .case-button:active { transform:scale(.98); }
+  :is(.project-report,.orbit-case) .project-cover > figure {
+    min-width:0; width:100%; margin:0; padding:16px;
+    background:var(--ds-surface); border:1px solid var(--ds-border); border-radius:16px;
+  }
+  :is(.project-report,.orbit-case) .project-cover > figure img {
+    display:block; width:100%; height:auto; aspect-ratio:4/3; max-height:none;
+    object-fit:contain; border:0; border-radius:0; background:var(--ds-surface);
+  }
+  :is(.project-report,.orbit-case) .project-cover figcaption { color:var(--ds-muted); font-size:.875rem; line-height:1.4; padding-top:16px; }
+  :is(.project-report,.orbit-case) .project-cover figcaption span { color:var(--ds-accent); white-space:normal; }
+  :is(.project-report,.orbit-case) .case-stats {
+    display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px;
+    padding:0; border:0; margin:0 0 64px;
+  }
+  :is(.project-report,.orbit-case) > .case-stats { max-width:1216px; margin:0 auto 64px; }
+  :is(.project-report,.orbit-case) .case-stats > div {
+    padding:24px; background:var(--ds-surface); border:1px solid var(--ds-border); border-radius:12px; min-width:0;
+  }
+  :is(.project-report,.orbit-case) .case-stats dt { color:var(--ds-text); font-family:var(--ds-mono); font-size:1.5rem; line-height:1.3333; letter-spacing:-.025em; font-weight:500; overflow-wrap:anywhere; }
+  :is(.project-report,.orbit-case) .case-stats dd { color:var(--ds-muted); font-size:.875rem; line-height:1.4; margin-top:8px; }
+  :is(.project-report,.orbit-case) .case-layout { grid-template-columns:240px minmax(0,1fr); gap:64px; margin-top:16px; }
+  :is(.project-report,.orbit-case) .case-layout article { min-width:0; }
+  :is(.project-report,.orbit-case) .case-toc {
+    top:24px; max-height:calc(100vh - 48px); overflow-y:auto; scrollbar-width:thin;
+    padding:24px; border:1px solid var(--ds-border); border-radius:12px; background:var(--ds-surface);
+  }
+  :is(.project-report,.orbit-case) .case-toc p { color:var(--ds-muted); font-size:.75rem; line-height:1.3333; letter-spacing:0; margin:0 0 16px; }
+  :is(.project-report,.orbit-case) .case-toc nav { gap:4px; }
+  :is(.project-report,.orbit-case) .case-toc nav p { margin:0; }
+  :is(.project-report,.orbit-case) .case-toc a {
+    display:block; color:var(--ds-muted); font-size:.875rem; line-height:1.4;
+    padding:8px 0; border:0; text-decoration:none;
+  }
+  :is(.project-report,.orbit-case) .case-toc a:hover { color:var(--ds-accent); }
+  :is(.project-report,.orbit-case) .case-section { margin:0 0 64px; padding:0; border:0; scroll-margin-top:32px; }
+  :is(.project-report,.orbit-case) :is(.case-section,.summary-grid) h2 { font-size:2.25rem; line-height:1.1111; letter-spacing:-.03em; margin:0 0 24px; }
+  :is(.project-report,.orbit-case) .case-section h3 { font-size:1.5rem; line-height:1.3333; margin:32px 0 16px; }
+  :is(.project-report,.orbit-case) :is(.case-section,.summary-grid) p { font-size:1rem; line-height:1.5; margin-bottom:16px; }
+  :is(.project-report,.orbit-case) .case-section li { margin-bottom:8px; }
+  :is(.project-report,.orbit-case) .summary-grid { gap:32px; margin-bottom:64px; }
+  :is(.project-report,.orbit-case) .summary-grid > div { background:var(--ds-surface); border:1px solid var(--ds-border); border-radius:12px; padding:32px; }
+  :is(.project-report,.orbit-case) .summary-grid h2 { font-size:1.875rem; line-height:1.2; }
+  :is(.project-report,.orbit-case) .table-wrap { margin:24px 0; border:1px solid var(--ds-border); border-radius:8px; overflow-x:auto; }
+  :is(.project-report,.orbit-case) :is(th,td) { font-size:.875rem; line-height:1.4; padding:16px; border-color:var(--ds-border); }
+  :is(.project-report,.orbit-case) th { color:var(--ds-text); background:var(--ds-raised); }
+  :is(.project-report,.orbit-case) td { color:var(--ds-text); }
+  :is(.project-report,.orbit-case) tbody tr:nth-child(even) { background:var(--ds-surface); }
+  :is(.project-report,.orbit-case) :is(.case-note,.case-callout,.formula-text,.part-facts,details) {
+    border:1px solid var(--ds-border); border-radius:12px; padding:24px;
+    background:var(--ds-surface); box-shadow:none;
+  }
+  :is(.project-report,.orbit-case) .case-callout { padding:40px; margin:64px 0; }
+  :is(.project-report,.orbit-case) .case-callout h2 { font-size:1.875rem; line-height:1.2; }
+  :is(.project-report,.orbit-case) :is(code,pre,.formula-text) { font-family:var(--ds-mono); font-size:.875rem; }
+  :is(.project-report,.orbit-case) pre { max-width:100%; overflow-x:auto; padding:24px; }
+  :is(.project-report,.orbit-case) :is(.case-section,.summary-grid) figure { margin:24px 0 32px; }
+  :is(.project-report,.orbit-case) :is(.case-section,.summary-grid) figcaption { color:var(--ds-muted); font-size:.875rem; line-height:1.4; padding-top:16px; }
+  :is(.project-report,.orbit-case) .case-footer { max-width:1280px; padding:32px; margin:0 auto; font-size:.875rem; border-top:1px solid var(--ds-border); color:var(--ds-muted); }
+  :is(.project-report,.orbit-case) .case-footer span { color:var(--ds-muted); font-size:.875rem; }
+  :is(.project-report,.orbit-case) :is(a,button,summary):focus-visible { outline:2px solid var(--ds-accent); outline-offset:4px; }
+  :is(.project-report,.orbit-case) summary { min-height:44px; }
+
+  /* Same neutral chrome for the working calculator. Calculation statuses and
+     white-paper drawings are intentionally independent of the site palette. */
+  body.tank-tool {
+    --bg:var(--ds-bg); --fg:var(--ds-text); --mut:var(--ds-muted); --card:var(--ds-surface);
+    --bd:var(--ds-border); --ib:var(--ds-muted); --hd:var(--ds-raised); --zebra:var(--ds-raised);
+    --ac:var(--ds-accent); --amber:var(--ds-accent); --onac:var(--ds-accent-ink);
+    --ink:var(--ds-bg); --rail:var(--ds-surface); --railfg:var(--ds-muted); --railbd:var(--ds-border);
+    --fb:var(--ds-font); --fd:var(--ds-font); --fe:var(--ds-font); --fm:var(--ds-mono);
+    font-family:var(--ds-font); font-size:1rem; background:var(--ds-bg); color:var(--ds-text);
+  }
+  .tank-tool > header { background:var(--ds-surface); color:var(--ds-text); }
+  .tank-tool .drop { background:var(--ds-accent); color:var(--ds-accent-ink); border:1px solid var(--ds-accent); border-radius:8px; box-shadow:none; font-size:.875rem; letter-spacing:0; }
+  .tank-tool .drop::before,.tank-tool .drop::after { display:none; }
+  .tank-tool h2 { font-family:var(--ds-font); font-weight:600; text-transform:none; letter-spacing:-.03em; }
+  .tank-tool > header::after { background:var(--ds-border); height:1px; }
+  .tank-tool .tb h1 { color:var(--ds-text); text-transform:none; letter-spacing:-.02em; font-size:1.5rem; line-height:1.3333; }
+  .tank-tool .tb .k { color:var(--ds-muted); font-size:.875rem; }
+  .tank-tool .thsw { background:var(--ds-raised); border:1px solid var(--ds-border); box-shadow:none; }
+  .tank-tool .thsw button { min-height:44px; color:var(--ds-muted); }
+  .tank-tool .thsw button[aria-pressed=true] { background:var(--ds-accent); color:var(--ds-accent-ink); box-shadow:none; }
+  .tank-tool [data-g] { --gc:var(--ds-accent); --gl:var(--ds-accent); }
+  .tank-tool nav.maintabs button { color:var(--ds-muted); text-transform:none; letter-spacing:0; font-size:.875rem; min-height:44px; }
+  .tank-tool nav.maintabs button::before { display:none; }
+  .tank-tool nav.maintabs button.on { color:var(--ds-accent-ink); background:var(--ds-accent); box-shadow:none; }
+  .tank-tool nav.subrail button { font-size:.875rem; min-height:44px; color:var(--ds-muted); text-transform:none; letter-spacing:0; }
+  .tank-tool nav.subrail button:hover { color:var(--ds-text); background:var(--ds-raised); }
+  .tank-tool nav.subrail button.on { color:var(--ds-accent-ink); background:var(--ds-accent); box-shadow:none; }
+  .tank-tool nav.subrail button.on::before { background:currentColor; }
+  .tank-tool nav.subrail .g { color:var(--ds-muted); font-size:.75rem; letter-spacing:0; text-transform:none; }
+  .tank-tool .kpis div { border-radius:12px; padding:24px; }
+  .tank-tool .kpis span { font-size:.875rem; line-height:1.4; letter-spacing:0; text-transform:none; }
+  .tank-tool .portfolio-return { display:inline-block; margin-bottom:8px; color:var(--ds-accent); font-size:.875rem; text-decoration:none; }
+  .tank-tool footer .ft { background:var(--ds-surface); color:var(--ds-text); border:1px solid var(--ds-border); box-shadow:none; border-radius:12px; padding:24px; }
+  .tank-tool footer :is(.by,.nm,.rl,.disc) { color:var(--ds-muted); text-shadow:none; }
+  .tank-tool footer .nm { color:var(--ds-text); text-transform:none; letter-spacing:0; }
+  .tank-tool footer .sep { background:var(--ds-border); box-shadow:none; }
+  .tank-tool button { transition:opacity 300ms cubic-bezier(.22,1,.36,1); }
+}
+@media screen and (max-width:1000px) {
+  :is(.project-report,.orbit-case) .case-nav { margin:16px 24px 0; }
+  :is(.project-report,.orbit-case) .theme-toggle-fixed { top:28px; right:40px; }
+  :is(.project-report,.orbit-case) .project-cover { gap:32px; }
+  :is(.project-report,.orbit-case) .case-hero h1 { font-size:2.25rem; line-height:1.1111; }
+  :is(.project-report,.orbit-case) .case-layout { grid-template-columns:minmax(0,1fr); gap:32px; }
+  :is(.project-report,.orbit-case) .case-toc { position:static; max-height:none; }
+  :is(.project-report,.orbit-case) .case-toc nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px 24px; }
+  :is(.project-report,.orbit-case) .case-stats { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  :is(.project-report,.orbit-case) > .case-stats { margin-left:32px; margin-right:32px; }
+}
+@media screen and (prefers-color-scheme:light) {
+  /* The calculator also supports an Auto mode with no data-theme attribute. */
+  :root:not([data-theme]):has(body.tank-tool) {
+    --ds-bg:#FAFAF8; --ds-surface:#FFFFFF; --ds-raised:#F0F0EB;
+    --ds-text:#20201E; --ds-muted:#61615C; --ds-border:#D4D4CF;
+    --ds-accent:#785B26; --ds-accent-ink:#FFFFFF;
+  }
+}
+@media screen and (max-width:680px) {
+  :is(.project-report,.orbit-case) main { padding:0 24px; }
+  :is(.project-report,.orbit-case) .case-nav { margin:16px 16px 0; padding:16px 64px 16px 16px; align-items:flex-start; flex-direction:column; gap:8px; }
+  :is(.project-report,.orbit-case) .case-brand span { display:none; }
+  :is(.project-report,.orbit-case) .case-nav nav { gap:16px; }
+  :is(.project-report,.orbit-case) .theme-toggle-fixed { top:32px; right:32px; }
+  :is(.project-report,.orbit-case) .project-cover { grid-template-columns:minmax(0,1fr); gap:32px; padding:40px 0; }
+  :is(.project-report,.orbit-case) > .project-cover { padding:40px 24px; }
+  :is(.project-report,.orbit-case) .case-hero h1 { letter-spacing:-.035em; }
+  :is(.project-report,.orbit-case) .case-hero h1 span { font-size:1.25rem; line-height:1.4; margin-top:16px; }
+  :is(.project-report,.orbit-case) .case-stats { gap:8px; margin-bottom:40px; }
+  :is(.project-report,.orbit-case) > .case-stats { margin-left:24px; margin-right:24px; }
+  :is(.project-report,.orbit-case) .case-stats > div { padding:16px; }
+  :is(.project-report,.orbit-case) .case-stats dt { font-size:1.25rem; line-height:1.4; }
+  :is(.project-report,.orbit-case) .case-toc nav { grid-template-columns:1fr; }
+  :is(.project-report,.orbit-case) .case-section { margin-bottom:40px; }
+  :is(.project-report,.orbit-case) :is(.case-section,.summary-grid) h2 { font-size:1.875rem; line-height:1.2; }
+  :is(.project-report,.orbit-case) .summary-grid { grid-template-columns:1fr; gap:24px; }
+  :is(.project-report,.orbit-case) .summary-grid > div { padding:24px; }
+  :is(.project-report,.orbit-case) .case-callout { padding:24px; margin:40px 0; }
+  :is(.project-report,.orbit-case) .case-footer { padding:24px; flex-direction:column; align-items:flex-start; gap:16px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  :is(.project-report,.orbit-case,.tank-tool) *, :is(.project-report,.orbit-case,.tank-tool) *::before { animation:none!important; transition:none!important; scroll-behavior:auto!important; }
+}
+@media print { .project-cover { display:block; } .portfolio-return { display:none; } }
