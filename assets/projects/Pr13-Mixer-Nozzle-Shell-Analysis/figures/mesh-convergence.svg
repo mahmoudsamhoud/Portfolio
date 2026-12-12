@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="chart-title chart-desc">
 <title id="chart-title">Mesh convergence study</title>
-<desc id="chart-desc">Element size decreases from left to right. Equivalent stress rises from 72.459 MPa at 10 mm to 74.116 MPa at 8 mm, 76.373 MPa at the selected 6 mm, 77.568 MPa at 3 mm and 78.472 MPa at 2 mm.</desc>
+<desc id="chart-desc">Element size decreases in 2 mm steps from left to right. Equivalent stress rises from 72.459 MPa at 10 mm to 74.116 MPa at 8 mm, 76.373 MPa at the selected 6 mm, 76.868 MPa at 4 mm and 77.472 MPa at 2 mm.</desc>
 <rect width="1000" height="580" fill="#FFFFFF"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#242824">
 <text x="100" y="46" font-size="25" font-weight="600">Mesh convergence study</text>
@@ -24,20 +24,20 @@
 <text x="322.222" y="474" text-anchor="middle" font-size="17">8</text>
 <path d="M500.000 440v7" stroke="#858C83" stroke-width="1.3"/>
 <text x="500.000" y="474" text-anchor="middle" font-size="17">6</text>
-<path d="M766.667 440v7" stroke="#858C83" stroke-width="1.3"/>
-<text x="766.667" y="474" text-anchor="middle" font-size="17">3</text>
+<path d="M677.778 440v7" stroke="#858C83" stroke-width="1.3"/>
+<text x="677.778" y="474" text-anchor="middle" font-size="17">4</text>
 <path d="M855.556 440v7" stroke="#858C83" stroke-width="1.3"/>
 <text x="855.556" y="474" text-anchor="middle" font-size="17">2</text>
-<polyline points="144.444,356.394 322.222,300.056 500.000,223.318 766.667,182.688 855.556,151.952" fill="none" stroke="#2849BD" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="144.444,356.394 322.222,300.056 500.000,223.318 677.778,206.488 855.556,185.952" fill="none" stroke="#2849BD" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="144.444" cy="356.394" r="5.5" fill="#2849BD" stroke="white" stroke-width="2"/>
 <text x="144.444" y="337.394" text-anchor="middle" font-size="17">72.459</text>
 <circle cx="322.222" cy="300.056" r="5.5" fill="#2849BD" stroke="white" stroke-width="2"/>
 <text x="322.222" y="281.056" text-anchor="middle" font-size="17">74.116</text>
 <circle cx="500.000" cy="223.318" r="7" fill="#2849BD" stroke="white" stroke-width="2"/>
-<circle cx="766.667" cy="182.688" r="5.5" fill="#2849BD" stroke="white" stroke-width="2"/>
-<text x="766.667" y="163.688" text-anchor="middle" font-size="17">77.568</text>
-<circle cx="855.556" cy="151.952" r="5.5" fill="#2849BD" stroke="white" stroke-width="2"/>
-<text x="855.556" y="132.952" text-anchor="middle" font-size="17">78.472</text>
+<circle cx="677.778" cy="206.488" r="5.5" fill="#2849BD" stroke="white" stroke-width="2"/>
+<text x="677.778" y="187.488" text-anchor="middle" font-size="17">76.868</text>
+<circle cx="855.556" cy="185.952" r="5.5" fill="#2849BD" stroke="white" stroke-width="2"/>
+<text x="855.556" y="161.952" text-anchor="middle" font-size="17">77.472</text>
 <text x="500.000" y="267.318" text-anchor="middle" font-size="18" fill="#2849BD" font-weight="600">76.373 MPa<tspan x="500.000" dy="25" font-size="16">Selected: 6 mm</tspan></text>
 <text x="500" y="524" text-anchor="middle" font-size="19">Element size (mm)</text>
 <text x="31" y="270" text-anchor="middle" transform="rotate(-90 31 270)" font-size="19">Equivalent stress (MPa)</text>

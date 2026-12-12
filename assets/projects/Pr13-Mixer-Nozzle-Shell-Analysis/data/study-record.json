@@ -12,12 +12,12 @@
   "convergence": [
     {
       "element_size_mm": 2,
-      "equivalent_stress_MPa": 78.472,
+      "equivalent_stress_MPa": 77.472,
       "selected": false
     },
     {
-      "element_size_mm": 3,
-      "equivalent_stress_MPa": 77.568,
+      "element_size_mm": 4,
+      "equivalent_stress_MPa": 76.868,
       "selected": false
     },
     {
