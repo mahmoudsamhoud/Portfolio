@@ -1,0 +1,48 @@
+/* Material States: shared geometry, type, and interaction tokens. */
+:root {
+  --body: "Geist", "Segoe UI", sans-serif;
+  --display: "Space Grotesk", "Geist", sans-serif;
+  --mono: "IBM Plex Mono", "Cascadia Code", Consolas, monospace;
+  --note: "Caveat", cursive;
+  --space-1: .25rem; --space-2: .5rem; --space-3: .75rem;
+  --space-4: 1rem; --space-6: 1.5rem; --space-8: 2rem;
+  --space-12: 3rem; --space-16: 4rem; --space-24: 6rem;
+  --gutter: clamp(1.25rem, 4.2vw, 6rem);
+  --content-width: 1440px;
+  --header-height: 88px;
+  --radius: 2px;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  --spring: cubic-bezier(.2, 1.25, .35, 1);
+  --duration: 800ms;
+  --motion-duration: 650ms;
+  --shadow: none;
+  --surface-texture: none;
+  --display-tracking: -.055em;
+  --display-weight: 500;
+  --rule-width: 1px;
+  --theme-x: 50vw; --theme-y: 48px;
+}
+/* Aliases let the original report content inherit the same system. */
+:root, :root[data-theme] {
+  --ds-bg: var(--bg); --ds-surface: var(--surface); --ds-raised: var(--raised);
+  --ds-band: var(--raised); --ds-text: var(--ink); --ds-muted: var(--muted);
+  --ds-border: var(--line); --ds-accent: var(--accent); --ds-accent-ink: var(--accent-ink);
+  --ds-accent-soft: var(--raised); --ds-action: var(--accent);
+  --ds-action-hover: var(--accent-hover); --ds-action-ink: var(--accent-ink);
+  --ds-control: var(--raised); --ds-control-ink: var(--ink);
+  --ds-font: var(--body); --ds-mono: var(--mono); --ds-ease: var(--ease);
+  --color-paper: var(--bg); --color-paper-2: var(--surface); --color-paper-3: var(--raised);
+  --color-ink: var(--ink); --color-ink-2: var(--ink); --color-muted: var(--muted);
+  --color-rule: var(--line); --color-rule-2: var(--muted);
+  --color-accent: var(--accent); --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--raised); --color-cool: var(--accent); --color-cool-soft: var(--raised);
+  --color-focus: var(--accent); --background-color: var(--bg); --surface-color: var(--surface);
+  --heading-color: var(--ink); --default-color: var(--ink); --secondary-text-color: var(--muted);
+  --border-color: var(--line); --primary-color: var(--accent); --secondary-color: var(--accent);
+  --accent-color: var(--accent); --contrast-color: var(--accent-ink);
+  --font-body: var(--body); --font-display: var(--display); --font-outlier: var(--mono);
+  --default-font: var(--body); --heading-font: var(--display); --nav-font: var(--body);
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --duration: 0ms; --motion-duration: 0ms; }
+}

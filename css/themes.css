@@ -1,0 +1,86 @@
+/* One site, four material states. Muted text is AA against its surface. */
+:root, :root[data-theme="yield"] {
+  color-scheme: dark;
+  --bg: #0D1117; --surface: #111820; --raised: #1E2A3A;
+  --ink: #E8EDF2; --muted: #7A8FA6;
+  --line: #526B87; --hairline: #2B3A4B;
+  --accent: #4FC3F7; --accent-hover: #90DCFC; --accent-ink: #0D1117;
+  --highlight: #FFB74D; --annotation: #FFCB80; --correction: #FFB74D;
+  --mesh-low: #275EAF; --mesh-mid: #26C6A6; --mesh-high: #FFB74D;
+  --mesh-line: #6CA7C9; --mesh-metal: #A7BBCD;
+  --display: "Space Grotesk", "Geist", sans-serif;
+  --body: "Geist", "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", "Cascadia Code", Consolas, monospace;
+  --note: "Caveat", cursive;
+  --display-weight: 500; --display-tracking: -.055em;
+  --motion-duration: 600ms; --radius: 2px; --shadow: none;
+  --surface-texture: none;
+}
+:root[data-theme="elastic"] {
+  color-scheme: light;
+  --bg: #F3F1EC; --surface: #E7E3DA; --raised: #DED9CE;
+  --ink: #14171C; --muted: #5B6470;
+  --line: #7E827F; --hairline: #B9B6AE;
+  --accent: #2438FF; --accent-hover: #1729CF; --accent-ink: #FFFFFF;
+  --highlight: #2438FF; --annotation: #2438FF; --correction: #2438FF;
+  --mesh-low: #D2D4DB; --mesh-mid: #8F98B3; --mesh-high: #2438FF;
+  --mesh-line: #14171C; --mesh-metal: #AEB3BD;
+  --display: "Instrument Serif", Georgia, serif;
+  --body: "Geist", "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+  --note: "Caveat", cursive;
+  --display-weight: 400; --display-tracking: -.045em;
+  --motion-duration: 850ms; --radius: 0; --shadow: none;
+  --surface-texture: none;
+}
+:root[data-theme="anodized"] {
+  color-scheme: dark;
+  --bg: #17181B; --surface: #22252B; --raised: #2A2D34;
+  --ink: #ECEBE8; --muted: #8A8F98;
+  --line: #626B78; --hairline: #3A404A;
+  --accent: #ECEBE8; --accent-hover: #C9A45C; --accent-ink: #17181B;
+  --highlight: #C9A45C; --annotation: #D8B97E; --correction: #C9A45C;
+  --anodize-1: #C9A45C; --anodize-2: #B0703A; --anodize-3: #6B4FBB;
+  --anodize-4: #2F6FDE; --anodize-5: #2BA6A0;
+  --mesh-low: #606875; --mesh-mid: #9CA4AE; --mesh-high: #D6D8DC;
+  --mesh-line: #737C8B; --mesh-metal: #BCC2CB;
+  --display: "Syne", "Geist", sans-serif;
+  --body: "Geist", "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+  --note: "Caveat", cursive;
+  --display-weight: 500; --display-tracking: -.045em;
+  --motion-duration: 850ms; --radius: 3px;
+  --shadow: 0 16px 40px #00000024;
+  --surface-texture: repeating-linear-gradient(0deg, transparent 0 2px, #FFFFFF03 2px 3px);
+}
+:root[data-theme="cyanotype"] {
+  color-scheme: dark;
+  --bg: #0B2A4A; --surface: #0F3D66; --raised: #12446F;
+  --ink: #EAF2FA; --muted: #9CC3E6;
+  --line: #80A8CD; --hairline: #47749B;
+  --accent: #EAF2FA; --accent-hover: #C6DFF5; --accent-ink: #0B2A4A;
+  --highlight: #9CC3E6; --correction: #E5484D; --annotation: #FFB0B3;
+  --mesh-low: #2C5D87; --mesh-mid: #7CADD6; --mesh-high: #EAF2FA;
+  --mesh-line: #9CC3E6; --mesh-metal: #9CC3E6;
+  --display: "Space Grotesk", "Geist", sans-serif;
+  --body: "Geist", "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+  --note: "Caveat", cursive;
+  --display-weight: 500; --display-tracking: -.045em;
+  --motion-duration: 1000ms; --radius: 0; --shadow: none;
+  --surface-texture: none;
+}
+/* The theme wipe is the requested clip-path exception to transform/opacity motion. */
+html.theme-transition::view-transition-group(*) { animation: none; }
+html.theme-transition::view-transition-old(root),
+html.theme-transition::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+html.theme-transition::view-transition-old(root) { z-index: 1; }
+html.theme-transition::view-transition-new(root) { z-index: 2; }
+.state-wipe { position: fixed; inset: 0; z-index: 2147483600; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) {
+  :root, :root[data-theme] { --duration: 0ms; --motion-duration: 0ms; }
+  html::view-transition-group(*), html::view-transition-new(*), html::view-transition-old(*) { animation: none !important; }
+}
+/* Refined shared palette and typography, across all four material states. */
+:root,:root[data-theme]{--body:"Geist","Segoe UI",sans-serif;--display:"Geist","Segoe UI",sans-serif;--mono:"IBM Plex Mono",Consolas,monospace;--note:var(--body);--display-weight:500;--display-tracking:-.045em}
+:root,:root[data-theme=elastic]{color-scheme:light;--bg:#F7F6F2;--surface:#EEEDE7;--raised:#E4E5DC;--ink:#242824;--muted:#63695F;--line:#7A8077;--hairline:#CFD1C7;--accent:#2849BD;--accent-hover:#1B3692;--accent-ink:#FFFFFF;--highlight:#2849BD;--annotation:#2849BD;--mesh-low:#D6DCE5;--mesh-mid:#8EA8D4;--mesh-high:#2849BD;--mesh-line:#536357;--mesh-metal:#B6C1C5}

@@ -39,7 +39,7 @@
 }
 .section-eyebrow {
   display:block;
-  color:var(--ds-accent);
+  color:var(--ds-muted);
   font-size:.875rem;
   margin-bottom:16px
 }
@@ -53,8 +53,8 @@
   z-index:9999;
   padding:16px;
   border-radius:8px;
-  background:var(--ds-accent);
-  color:var(--ds-accent-ink)
+  background:var(--ds-action);
+  color:var(--ds-action-ink)
 }
 .skip-link:focus {
   top:16px
@@ -141,7 +141,7 @@
   background:var(--ds-raised)
 }
 .index-page .navmenu li:last-child a {
-  color:var(--ds-accent)
+  color:var(--ds-action)
 }
 .header-controls {
   display:flex;
@@ -174,31 +174,34 @@
   width:100%
 }
 .index-page .hero {
+  --ds-text:var(--palette-paper);
+  --ds-muted:var(--palette-steel);
+  --ds-action:var(--palette-amber);
+  --ds-action-hover:var(--palette-amber-hover);
+  --ds-action-ink:var(--palette-graphite);
+  --ds-accent:var(--palette-amber);
+  position:relative;
+  isolation:isolate;
   display:block;
   min-height:0;
-  padding:160px 0 0;
+  padding:0;
   overflow:hidden;
-  background:var(--ds-bg)
+  background:var(--palette-graphite);
+  color:var(--ds-text)
 }
 .index-page .hero::before,.index-page .hero::after {
   display:none
 }
-.cover-grid {
-  display:grid;
-  grid-template-columns:1.05fr 1fr;
-  align-items:center;
-  gap:64px;
-  padding-bottom:64px
-}
 .index-page .hero h1 {
   font:600 3.75rem/1 var(--ds-font);
-  letter-spacing:-.055em;
+  letter-spacing:-.05em;
   max-width:680px;
   margin:0 0 32px;
-  background:linear-gradient(100deg,var(--ds-heading-start),var(--ds-heading-end));
+  color:var(--ds-text);
+  background:linear-gradient(100deg,#FFFFFF,#9B9B9B);
   background-clip:text;
   -webkit-background-clip:text;
-  color:transparent
+  -webkit-text-fill-color:transparent
 }
 .index-page .hero .hero-description {
   max-width:520px;
@@ -212,22 +215,23 @@
   gap:24px;
   flex-wrap:wrap
 }
-.primary-button {
+.index-page .primary-button {
   display:inline-flex;
   align-items:center;
   justify-content:center;
+  gap:12px;
   padding:12px 24px;
   min-height:48px;
-  background:var(--ds-accent);
-  color:var(--ds-accent-ink);
-  border:1px solid var(--ds-accent);
+  background:var(--ds-action);
+  color:var(--ds-action-ink);
+  border:1px solid var(--ds-action);
   border-radius:8px;
   font:600 1rem/1.5 var(--ds-font);
   transition:transform .5s var(--ds-ease),background-color .3s var(--ds-ease)
 }
-.primary-button:hover {
-  color:var(--ds-accent-ink);
-  background:var(--ds-accent-hover);
+.index-page .primary-button:hover {
+  color:var(--ds-action-ink);
+  background:var(--ds-action-hover);
   transform:translateY(-2px);
   box-shadow:none
 }
@@ -244,70 +248,70 @@
 }
 .hero-proof strong {
   font:500 1.25rem var(--ds-mono);
-  color:var(--ds-accent)
+  color:var(--ds-action)
 }
-.cover-study {
-  display:block;
-  color:var(--ds-text);
-  background:var(--ds-surface);
-  border:1px solid var(--ds-border);
-  border-radius:16px;
-  padding:8px;
+.index-page .hero .hero-art {
+  position:absolute;
+  inset:0;
+  z-index:0;
   overflow:hidden
 }
-.cover-study:hover {
-  color:var(--ds-text)
-}
-.cover-study-media {
-  border-radius:8px;
-  overflow:hidden;
-  background:#e8edf3;
-  aspect-ratio:1.22
-}
-.index-page .hero .cover-study img {
-  position:static;
+.index-page .hero .hero-art img {
+  position:absolute;
+  inset:0;
   display:block;
   width:100%;
   height:100%;
+  max-width:none;
   object-fit:cover;
-  transform:scale(1.05);
-  transition:transform .5s var(--ds-ease)
+  object-position:center;
+  opacity:1;
+  transform:none;
+  filter:none
 }
-.cover-study:hover img {
-  transform:scale(1.09)
-}
-.cover-study-caption {
+.index-page .hero-content {
+  position:relative;
+  z-index:1;
   display:flex;
-  justify-content:space-between;
-  gap:16px;
   align-items:center;
-  padding:24px 16px 16px
+  min-height:max(720px,min(900px,100svh));
+  padding-block:160px 96px
 }
-.cover-study-caption small {
-  display:block;
+.cover-copy {
+  width:48%;
+  max-width:600px
+}
+.index-page .hero .hero-kicker {
   color:var(--ds-muted);
-  font-size:.875rem;
-  margin-bottom:8px
+  font:400 .875rem/1.4 var(--ds-font);
+  text-transform:none;
+  letter-spacing:0;
+  max-width:480px;
+  margin:0 0 24px
 }
-.cover-study-caption strong {
+.hero-actions .primary-button span {
+  color:inherit;
   font-size:1.25rem;
-  font-weight:500
+  line-height:1
 }
-.cover-study-caption>span:last-child {
-  font-size:.875rem;
-  color:var(--ds-accent)
+.engineering-disciplines {
+  background:var(--ds-surface)
 }
 .discipline-row {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:24px;
-  padding:24px 0;
-  color:var(--ds-muted);
-  font-size:.875rem
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:32px;
+  padding:32px 0;
+  color:var(--ds-text);
+  font-size:1rem;
+  line-height:1.5
 }
-.discipline-row span:first-child {
-  color:var(--ds-text)
+.discipline-row small {
+  display:block;
+  color:var(--ds-muted);
+  font-size:.75rem;
+  line-height:1.3333;
+  margin-bottom:8px
 }
 .work-heading {
   display:flex;
@@ -341,9 +345,9 @@
   transition:background-color .3s var(--ds-ease),color .3s var(--ds-ease)
 }
 .index-page .portfolio-filters li:is(:hover,.filter-active) {
-  background:var(--ds-accent);
-  border-color:var(--ds-accent);
-  color:var(--ds-accent-ink)
+  background:var(--ds-control);
+  border-color:var(--ds-control);
+  color:var(--ds-control-ink)
 }
 .index-page .isotope-container {
   display:grid;
@@ -402,7 +406,7 @@
 }
 .index-page .project-index {
   font:500 .875rem/1.4 var(--ds-font);
-  color:var(--ds-accent);
+  color:var(--ds-muted);
   margin-bottom:16px;
   letter-spacing:0;
   text-transform:none
@@ -445,12 +449,13 @@
   height:12px
 }
 .index-page .portfolio-item:is(:hover,:focus-visible) .project-open {
-  background:var(--ds-accent);
-  color:var(--ds-accent-ink);
-  border-color:var(--ds-accent)
+  background:var(--ds-action);
+  color:var(--ds-action-ink);
+  border-color:var(--ds-action)
 }
 .index-page #approach {
-  background:var(--ds-surface)
+  background:var(--ds-band);
+  --ds-muted:var(--ds-text)
 }
 .approach-layout {
   display:grid;
@@ -535,7 +540,7 @@
 }
 .index-page .resume-item h5 {
   background:transparent;
-  color:var(--ds-accent);
+  color:var(--ds-muted);
   font:400 .875rem/1.4 var(--ds-mono);
   margin:0 0 12px;
   padding:0
@@ -546,7 +551,7 @@
   margin:0 0 8px
 }
 .education-honor {
-  color:var(--ds-accent)!important
+  color:var(--ds-action)!important
 }
 .index-page .skills-columns {
   display:grid;
@@ -637,8 +642,8 @@
   color:var(--ds-muted)
 }
 .index-page .contact .php-email-form button[type=submit] {
-  background:var(--ds-accent);
-  color:var(--ds-accent-ink);
+  background:var(--ds-action);
+  color:var(--ds-action-ink);
   border-radius:8px;
   padding:12px 24px;
   font:600 1rem/1.5 var(--ds-font)
@@ -675,7 +680,7 @@
   padding-block:12px
 }
 .footer-links a:hover {
-  color:var(--ds-accent)
+  color:var(--ds-action)
 }
 .index-page .footer .copyright {
   padding:24px 0 0;
@@ -685,9 +690,12 @@
   color:var(--ds-muted)
 }
 .index-page .scroll-top {
-  background:var(--ds-accent);
-  color:var(--ds-accent-ink);
+  background:var(--ds-control);
+  color:var(--ds-control-ink);
   border-radius:8px
+}
+.index-page .scroll-top i {
+  color:inherit
 }
 .index-page .modal {
   background:#000b;
@@ -731,9 +739,9 @@
   font-size:1rem
 }
 .index-page .view-report-btn {
-  background:var(--ds-accent);
-  color:var(--ds-accent-ink);
-  border:1px solid var(--ds-accent);
+  background:var(--ds-action);
+  color:var(--ds-action-ink);
+  border:1px solid var(--ds-action);
   border-radius:8px;
   padding:12px
 }
@@ -806,15 +814,27 @@
   display:block;
   margin-top:16px;
 }
+/* Amber connects the interface accents to the computational cover artwork. */
+.section-eyebrow::before {
+  content:"";
+  display:inline-block;
+  width:16px;
+  height:2px;
+  margin-right:12px;
+  vertical-align:middle;
+  background:var(--ds-accent);
+}
+.project-open-icon { color:var(--ds-accent); }
+.index-page .navmenu a.active {
+  background:var(--ds-control);
+  color:var(--ds-control-ink);
+}
 @media(max-width:1400px)  {
   .index-page .hero h1  {
     font-size:3rem;
   }
 }
 @media(max-width:1100px) {
-  .cover-grid {
-    gap:32px
-  }
   .index-page .hero h1 {
     font-size:3rem
   }
@@ -896,25 +916,10 @@
     width:100%;
     padding:16px
   }
-  .index-page .hero {
-    padding:120px 0 0
-  }
-  .cover-grid {
-    grid-template-columns:1fr;
-    gap:40px;
-    padding-bottom:40px
-  }
+
   .index-page .hero h1 {
     font-size:3rem;
     max-width:600px
-  }
-  .cover-study-media {
-    aspect-ratio:16/10
-  }
-  .discipline-row {
-    flex-wrap:wrap;
-    justify-content:flex-start;
-    gap:12px 24px
   }
   .approach-layout {
     grid-template-columns:1fr;
@@ -955,15 +960,6 @@
   .hero-proof {
     margin-top:24px
   }
-  .cover-study-caption {
-    padding:16px 8px 8px
-  }
-  .cover-study-caption strong {
-    font-size:1.125rem
-  }
-  .cover-study-caption>span:last-child {
-    display:none
-  }
   .index-page .isotope-container {
     grid-template-columns:1fr
   }
@@ -1001,12 +997,26 @@
     padding:16px
   }
 }
+@media(max-width:1100px) {
+  .index-page .engineering-hero { display:flex; flex-direction:column; padding:0; }
+  .index-page .engineering-hero .hero-content { min-height:0; padding-block:128px 40px; order:1; }
+  .engineering-hero .cover-copy { width:100%; max-width:680px; }
+  .index-page .engineering-hero .hero-art { position:relative; inset:auto; order:2; width:100%; height:auto; aspect-ratio:1.6; }
+  .index-page .engineering-hero .hero-art img { object-position:right center; }
+  .discipline-row { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 32px; }
+}
+@media(max-width:540px) {
+  .index-page .engineering-hero .hero-content { padding-block:112px 32px; }
+  .index-page .engineering-hero .hero-art { height:360px; }
+  .index-page .hero .hero-kicker { font-size:.75rem; line-height:1.3333; max-width:300px; margin-bottom:24px; }
+  .discipline-row { font-size:.875rem; gap:24px 16px; }
+}
 @media(prefers-reduced-motion:reduce) {
   .index-page .entrance,.index-page .reveal.is-pending {
     opacity:1;
     transform:none
   }
-  .index-page .portfolio-item:hover,.index-page .cover-study:hover img,.primary-button:hover {
+  .index-page .portfolio-item:hover,.primary-button:hover {
     transform:none
   }
 }

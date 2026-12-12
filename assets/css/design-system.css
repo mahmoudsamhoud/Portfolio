@@ -1,31 +1,24 @@
 /* Raw palette → semantic roles. Shared across the portfolio and all projects. */
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap');
 :root  {
-  --gray-00:#fff;
-  --gray-50:#fafaf8;
-  --gray-100:#f0f0ed;
-  --gray-200:#e4e4df;
-  --gray-300:#c9c9c3;
-  --gray-400:#b8b8b8;
-  --gray-500:#8c8c86;
-  --gray-600:#61615c;
-  --gray-700:#454545;
-  --gray-750:#313131;
-  --gray-800:#272727;
-  --gray-850:#1f1f1f;
-  --gray-870:#181818;
-  --gray-950:#20201e;
-  --gray-1000:#000;
-  --brass-50:#fcf8ed;
-  --brass-100:#f4e8cb;
-  --brass-200:#ead4a4;
-  --brass-300:#e2c48b;
-  --brass-400:#d9b56d;
-  --brass-500:#bf9953;
-  --brass-600:#9d793b;
-  --brass-700:#785b26;
-  --brass-800:#594321;
-  --brass-900:#392e1f;
+  --palette-graphite:#181818;
+  --palette-panel:#1F1F1F;
+  --palette-raised:#272727;
+  --palette-band:#313131;
+  --palette-paper:#F2F4F7;
+  --palette-light-surface:#E5EAF0;
+  --palette-light-raised:#DCE3EA;
+  --palette-light-band:#CCD6E1;
+  --palette-ink:#202833;
+  --palette-slate:#526174;
+  --palette-steel:#AAB6C5;
+  --palette-border:#4A535F;
+  --palette-light-border:#96A5B6;
+  --palette-amber:#D8A35D;
+  --palette-amber-hover:#E8BC7D;
+  --palette-amber-dark:#88581F;
+  --palette-amber-soft:#382E21;
+  --palette-amber-light:#EDE0CA;
   --space-0:0;
   --space-25:2px;
   --space-50:4px;
@@ -52,35 +45,62 @@
   --ds-mono:'Geist Mono',ui-monospace,monospace;
   --ds-ease:cubic-bezier(.22,1,.36,1);
 }
-:root,:root[data-theme='dark']  {
+:root,:root[data-theme='dark'] {
   color-scheme:dark;
-  --ds-bg:var(--gray-870);
-  --ds-surface:var(--gray-850);
-  --ds-raised:var(--gray-800);
-  --ds-text:#f5f5f5;
-  --ds-muted:var(--gray-400);
-  --ds-border:var(--gray-700);
-  --ds-accent:var(--brass-400);
-  --ds-accent-hover:var(--brass-200);
-  --ds-accent-ink:var(--gray-870);
-  --ds-accent-soft:var(--brass-900);
-  --ds-heading-start:#fff;
-  --ds-heading-end:#9b9b9b;
+  --ds-bg:var(--palette-graphite);
+  --ds-surface:var(--palette-panel);
+  --ds-raised:var(--palette-raised);
+  --ds-band:var(--palette-band);
+  --ds-text:var(--palette-paper);
+  --ds-muted:var(--palette-steel);
+  --ds-border:var(--palette-border);
+  --ds-accent:var(--palette-amber);
+  --ds-accent-ink:var(--palette-graphite);
+  --ds-accent-soft:var(--palette-amber-soft);
+  --ds-action:var(--palette-amber);
+  --ds-action-hover:var(--palette-amber-hover);
+  --ds-action-ink:var(--palette-graphite);
+  --ds-control:var(--palette-band);
+  --ds-control-ink:var(--palette-amber);
 }
-:root[data-theme='light']  {
+:root[data-theme='light'] {
   color-scheme:light;
-  --ds-bg:var(--gray-50);
-  --ds-surface:var(--gray-00);
-  --ds-raised:var(--gray-100);
-  --ds-text:var(--gray-950);
-  --ds-muted:var(--gray-600);
-  --ds-border:var(--gray-300);
-  --ds-accent:var(--brass-700);
-  --ds-accent-hover:var(--brass-800);
-  --ds-accent-ink:var(--gray-00);
-  --ds-accent-soft:var(--brass-100);
-  --ds-heading-start:#000;
-  --ds-heading-end:#666;
+  --ds-bg:var(--palette-paper);
+  --ds-surface:var(--palette-light-surface);
+  --ds-raised:var(--palette-light-raised);
+  --ds-band:var(--palette-light-band);
+  --ds-text:var(--palette-ink);
+  --ds-muted:var(--palette-slate);
+  --ds-border:var(--palette-light-border);
+  --ds-accent:var(--palette-amber-dark);
+  --ds-accent-ink:var(--palette-paper);
+  --ds-accent-soft:var(--palette-amber-light);
+  --ds-action:var(--palette-amber-dark);
+  --ds-action-hover:var(--palette-ink);
+  --ds-action-ink:var(--palette-paper);
+  --ds-control:var(--palette-light-band);
+  --ds-control-ink:var(--palette-ink);
+}
+@media (prefers-color-scheme:light) {
+  /* The calculator's Auto mode follows the operating system. */
+  :root:not([data-theme]):has(body.tank-tool) {
+    color-scheme:light;
+    --ds-bg:var(--palette-paper);
+    --ds-surface:var(--palette-light-surface);
+    --ds-raised:var(--palette-light-raised);
+    --ds-band:var(--palette-light-band);
+    --ds-text:var(--palette-ink);
+    --ds-muted:var(--palette-slate);
+    --ds-border:var(--palette-light-border);
+    --ds-accent:var(--palette-amber-dark);
+    --ds-accent-ink:var(--palette-paper);
+    --ds-accent-soft:var(--palette-amber-light);
+    --ds-action:var(--palette-amber-dark);
+    --ds-action-hover:var(--palette-ink);
+    --ds-action-ink:var(--palette-paper);
+    --ds-control:var(--palette-light-band);
+    --ds-control-ink:var(--palette-ink);
+  }
 }
 :root,:root[data-theme],:root[data-default-theme]  {
   --color-paper:var(--ds-bg);
@@ -91,10 +111,10 @@
   --color-muted:var(--ds-muted);
   --color-rule:var(--ds-border);
   --color-rule-2:var(--ds-muted);
-  --color-accent:var(--ds-accent);
-  --color-accent-ink:var(--ds-accent-ink);
+  --color-accent:var(--ds-action);
+  --color-accent-ink:var(--ds-action-ink);
   --color-accent-soft:var(--ds-accent-soft);
-  --color-cool:var(--ds-accent);
+  --color-cool:var(--ds-text);
   --color-cool-soft:var(--ds-accent-soft);
   --color-focus:var(--ds-accent);
   --background-color:var(--ds-bg);
@@ -103,10 +123,10 @@
   --default-color:var(--ds-text);
   --secondary-text-color:var(--ds-muted);
   --border-color:var(--ds-border);
-  --primary-color:var(--ds-accent);
-  --secondary-color:var(--ds-accent);
-  --accent-color:var(--ds-accent);
-  --contrast-color:var(--ds-accent-ink);
+  --primary-color:var(--ds-action);
+  --secondary-color:var(--ds-action);
+  --accent-color:var(--ds-action);
+  --contrast-color:var(--ds-action-ink);
   --font-body:var(--ds-font);
   --font-display:var(--ds-font);
   --font-outlier:var(--ds-mono);
@@ -119,6 +139,7 @@
 }
 html  {
   scroll-padding-top:112px;
+  background:var(--ds-bg);
 }
 body  {
   font:400 1rem/1.65 var(--ds-font);
@@ -140,8 +161,8 @@ em  {
   font-style:normal;
 }
 ::selection  {
-  background:var(--ds-accent);
-  color:var(--ds-accent-ink);
+  background:var(--ds-control);
+  color:var(--ds-control-ink);
 }
 :is(a,button,input,textarea,select,summary,[tabindex]):focus-visible  {
   outline:2px solid var(--ds-accent);
@@ -191,12 +212,12 @@ button:disabled  {
   :root,:root[data-theme]  {
     --ds-bg:#fff;
     --ds-surface:#fff;
-    --ds-raised:#eee;
-    --ds-text:#181818;
-    --ds-muted:#454545;
-    --ds-border:#bbb;
-    --ds-accent:#785b26;
-    --ds-accent-ink:#fff;
+    --ds-raised:var(--palette-light-surface);
+    --ds-text:var(--palette-ink);
+    --ds-muted:var(--palette-slate);
+    --ds-border:var(--palette-light-border);
+    --ds-action:var(--palette-ink);
+    --ds-action-ink:#fff;
   }
 }
 @media(prefers-reduced-motion:reduce)  {

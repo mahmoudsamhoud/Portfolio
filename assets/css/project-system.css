@@ -18,11 +18,11 @@
   :is(.project-report,.orbit-case) .case-brand span { color:var(--ds-muted); font-size:.875rem; font-weight:400; }
   :is(.project-report,.orbit-case) .case-nav nav { gap:24px; flex-wrap:wrap; font-size:.875rem; }
   :is(.project-report,.orbit-case) .case-nav a { color:var(--ds-muted); text-decoration:none; }
-  :is(.project-report,.orbit-case) .case-nav a:hover { color:var(--ds-accent); }
+  :is(.project-report,.orbit-case) .case-nav a:hover { color:var(--ds-action); }
   :is(.project-report,.orbit-case) .theme-toggle-fixed {
     top:36px; right:max(32px,calc((100vw - 1216px)/2 + 16px));
     bottom:auto; width:40px; height:40px; border-radius:9999px;
-    color:var(--ds-accent); background:var(--ds-raised); border:1px solid var(--ds-border); box-shadow:none;
+    color:var(--ds-action); background:var(--ds-raised); border:1px solid var(--ds-border); box-shadow:none;
   }
   :is(.project-report,.orbit-case) .project-cover {
     display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.95fr);
@@ -31,7 +31,7 @@
   :is(.project-report,.orbit-case) > .project-cover { max-width:1280px; margin:0 auto; padding:64px 32px; }
   :is(.project-report,.orbit-case) .project-cover .case-hero { margin:0; padding:0; max-width:680px; min-width:0; }
   :is(.project-report,.orbit-case) .case-kicker {
-    color:var(--ds-accent); font-size:.875rem; line-height:1.4; letter-spacing:0;
+    color:var(--ds-muted); font-size:.875rem; line-height:1.4; letter-spacing:0;
     text-transform:none; font-weight:500; margin:0 0 24px;
   }
   :is(.project-report,.orbit-case) .case-hero h1 {
@@ -50,11 +50,11 @@
   :is(.project-report,.orbit-case) .case-actions { gap:16px 24px; margin-top:32px; font-size:.875rem; }
   :is(.project-report,.orbit-case) .case-button {
     display:inline-flex; align-items:center; justify-content:center; min-height:44px;
-    padding:8px 12px; border:1px solid var(--ds-accent); border-radius:8px;
-    background:var(--ds-accent); color:var(--ds-accent-ink); font-size:.875rem; font-weight:600;
+    padding:8px 12px; border:1px solid var(--ds-action); border-radius:8px;
+    background:var(--ds-action); color:var(--ds-action-ink); font-size:.875rem; font-weight:600;
     text-decoration:none; transition:opacity 300ms cubic-bezier(.22,1,.36,1),transform 500ms cubic-bezier(.22,1,.36,1);
   }
-  :is(.project-report,.orbit-case) .case-button:hover { background:var(--ds-accent); color:var(--ds-accent-ink); opacity:.86; }
+  :is(.project-report,.orbit-case) .case-button:hover { background:var(--ds-action-hover); color:var(--ds-action-ink); }
   :is(.project-report,.orbit-case) .case-button:active { transform:scale(.98); }
   :is(.project-report,.orbit-case) .project-cover > figure {
     min-width:0; width:100%; margin:0; padding:16px;
@@ -65,7 +65,7 @@
     object-fit:contain; border:0; border-radius:0; background:var(--ds-surface);
   }
   :is(.project-report,.orbit-case) .project-cover figcaption { color:var(--ds-muted); font-size:.875rem; line-height:1.4; padding-top:16px; }
-  :is(.project-report,.orbit-case) .project-cover figcaption span { color:var(--ds-accent); white-space:normal; }
+  :is(.project-report,.orbit-case) .project-cover figcaption span { color:var(--ds-action); white-space:normal; }
   :is(.project-report,.orbit-case) .case-stats {
     display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px;
     padding:0; border:0; margin:0 0 64px;
@@ -89,7 +89,7 @@
     display:block; color:var(--ds-muted); font-size:.875rem; line-height:1.4;
     padding:8px 0; border:0; text-decoration:none;
   }
-  :is(.project-report,.orbit-case) .case-toc a:hover { color:var(--ds-accent); }
+  :is(.project-report,.orbit-case) .case-toc a:hover { color:var(--ds-action); }
   :is(.project-report,.orbit-case) .case-section { margin:0 0 64px; padding:0; border:0; scroll-margin-top:32px; }
   :is(.project-report,.orbit-case) :is(.case-section,.summary-grid) h2 { font-size:2.25rem; line-height:1.1111; letter-spacing:-.03em; margin:0 0 24px; }
   :is(.project-report,.orbit-case) .case-section h3 { font-size:1.5rem; line-height:1.3333; margin:32px 0 16px; }
@@ -118,18 +118,22 @@
   :is(.project-report,.orbit-case) :is(a,button,summary):focus-visible { outline:2px solid var(--ds-accent); outline-offset:4px; }
   :is(.project-report,.orbit-case) summary { min-height:44px; }
 
-  /* Same neutral chrome for the working calculator. Calculation statuses and
+  :is(.project-report,.orbit-case) .case-kicker::before { content:""; display:inline-block; width:16px; height:2px; margin-right:12px; vertical-align:middle; background:var(--ds-accent); }
+  :is(.project-report,.orbit-case) .reading-progress-bar { background:var(--ds-accent); }
+  :is(.project-report,.orbit-case) th { background:var(--ds-band); }
+
+  /* Shared engineering palette for the working calculator. Calculation statuses and
      white-paper drawings are intentionally independent of the site palette. */
   body.tank-tool {
     --bg:var(--ds-bg); --fg:var(--ds-text); --mut:var(--ds-muted); --card:var(--ds-surface);
     --bd:var(--ds-border); --ib:var(--ds-muted); --hd:var(--ds-raised); --zebra:var(--ds-raised);
-    --ac:var(--ds-accent); --amber:var(--ds-accent); --onac:var(--ds-accent-ink);
+    --ac:var(--ds-action); --amber:var(--ds-action); --onac:var(--ds-action-ink);
     --ink:var(--ds-bg); --rail:var(--ds-surface); --railfg:var(--ds-muted); --railbd:var(--ds-border);
     --fb:var(--ds-font); --fd:var(--ds-font); --fe:var(--ds-font); --fm:var(--ds-mono);
     font-family:var(--ds-font); font-size:1rem; background:var(--ds-bg); color:var(--ds-text);
   }
   .tank-tool > header { background:var(--ds-surface); color:var(--ds-text); }
-  .tank-tool .drop { background:var(--ds-accent); color:var(--ds-accent-ink); border:1px solid var(--ds-accent); border-radius:8px; box-shadow:none; font-size:.875rem; letter-spacing:0; }
+  .tank-tool .drop { background:var(--ds-action); color:var(--ds-action-ink); border:1px solid var(--ds-action); border-radius:8px; box-shadow:none; font-size:.875rem; letter-spacing:0; }
   .tank-tool .drop::before,.tank-tool .drop::after { display:none; }
   .tank-tool h2 { font-family:var(--ds-font); font-weight:600; text-transform:none; letter-spacing:-.03em; }
   .tank-tool > header::after { background:var(--ds-border); height:1px; }
@@ -137,19 +141,19 @@
   .tank-tool .tb .k { color:var(--ds-muted); font-size:.875rem; }
   .tank-tool .thsw { background:var(--ds-raised); border:1px solid var(--ds-border); box-shadow:none; }
   .tank-tool .thsw button { min-height:44px; color:var(--ds-muted); }
-  .tank-tool .thsw button[aria-pressed=true] { background:var(--ds-accent); color:var(--ds-accent-ink); box-shadow:none; }
-  .tank-tool [data-g] { --gc:var(--ds-accent); --gl:var(--ds-accent); }
+  .tank-tool .thsw button[aria-pressed=true] { background:var(--ds-control); color:var(--ds-control-ink); box-shadow:none; }
+  .tank-tool [data-g] { --gc:var(--ds-action); --gl:var(--ds-action); }
   .tank-tool nav.maintabs button { color:var(--ds-muted); text-transform:none; letter-spacing:0; font-size:.875rem; min-height:44px; }
   .tank-tool nav.maintabs button::before { display:none; }
-  .tank-tool nav.maintabs button.on { color:var(--ds-accent-ink); background:var(--ds-accent); box-shadow:none; }
+  .tank-tool nav.maintabs button.on { color:var(--ds-control-ink); background:var(--ds-control); box-shadow:none; }
   .tank-tool nav.subrail button { font-size:.875rem; min-height:44px; color:var(--ds-muted); text-transform:none; letter-spacing:0; }
   .tank-tool nav.subrail button:hover { color:var(--ds-text); background:var(--ds-raised); }
-  .tank-tool nav.subrail button.on { color:var(--ds-accent-ink); background:var(--ds-accent); box-shadow:none; }
+  .tank-tool nav.subrail button.on { color:var(--ds-control-ink); background:var(--ds-control); box-shadow:none; }
   .tank-tool nav.subrail button.on::before { background:currentColor; }
   .tank-tool nav.subrail .g { color:var(--ds-muted); font-size:.75rem; letter-spacing:0; text-transform:none; }
   .tank-tool .kpis div { border-radius:12px; padding:24px; }
   .tank-tool .kpis span { font-size:.875rem; line-height:1.4; letter-spacing:0; text-transform:none; }
-  .tank-tool .portfolio-return { display:inline-block; margin-bottom:8px; color:var(--ds-accent); font-size:.875rem; text-decoration:none; }
+  .tank-tool .portfolio-return { display:inline-block; margin-bottom:8px; color:var(--ds-action); font-size:.875rem; text-decoration:none; }
   .tank-tool footer .ft { background:var(--ds-surface); color:var(--ds-text); border:1px solid var(--ds-border); box-shadow:none; border-radius:12px; padding:24px; }
   .tank-tool footer :is(.by,.nm,.rl,.disc) { color:var(--ds-muted); text-shadow:none; }
   .tank-tool footer .nm { color:var(--ds-text); text-transform:none; letter-spacing:0; }
@@ -166,14 +170,6 @@
   :is(.project-report,.orbit-case) .case-toc nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px 24px; }
   :is(.project-report,.orbit-case) .case-stats { grid-template-columns:repeat(2,minmax(0,1fr)); }
   :is(.project-report,.orbit-case) > .case-stats { margin-left:32px; margin-right:32px; }
-}
-@media screen and (prefers-color-scheme:light) {
-  /* The calculator also supports an Auto mode with no data-theme attribute. */
-  :root:not([data-theme]):has(body.tank-tool) {
-    --ds-bg:#FAFAF8; --ds-surface:#FFFFFF; --ds-raised:#F0F0EB;
-    --ds-text:#20201E; --ds-muted:#61615C; --ds-border:#D4D4CF;
-    --ds-accent:#785B26; --ds-accent-ink:#FFFFFF;
-  }
 }
 @media screen and (max-width:680px) {
   :is(.project-report,.orbit-case) main { padding:0 24px; }

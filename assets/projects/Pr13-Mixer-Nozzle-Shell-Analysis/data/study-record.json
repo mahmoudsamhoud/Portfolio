@@ -1,0 +1,115 @@
+{
+  "title": "Mixer nozzle and shell junction",
+  "analysis": "Static Structural",
+  "load_case_count": 1,
+  "sources": {
+    "geometry": "3D/MixerNozzleAssembly.scdoc",
+    "analysis": "Analysis/NozzleMixerAnalysis_files/dp0/SYS/MECH",
+    "figures": "Results",
+    "convergence": "User-supplied mesh-convergence table"
+  },
+  "selected_element_size_mm": 6,
+  "convergence": [
+    {
+      "element_size_mm": 2,
+      "equivalent_stress_MPa": 78.472,
+      "selected": false
+    },
+    {
+      "element_size_mm": 3,
+      "equivalent_stress_MPa": 77.568,
+      "selected": false
+    },
+    {
+      "element_size_mm": 6,
+      "equivalent_stress_MPa": 76.373,
+      "selected": true
+    },
+    {
+      "element_size_mm": 8,
+      "equivalent_stress_MPa": 74.116,
+      "selected": false
+    },
+    {
+      "element_size_mm": 10,
+      "equivalent_stress_MPa": 72.459,
+      "selected": false
+    }
+  ],
+  "exported_results": {
+    "max_equivalent_stress_MPa": 76.373,
+    "max_total_deformation_mm": 0.03817,
+    "source_images": [
+      "Equivalent Stress.png",
+      "Equivalent StressDetails.png",
+      "TotalDeformation.png",
+      "TotalDeformationDetails.png"
+    ]
+  },
+  "model": {
+    "bodies": [
+      "Shell",
+      "Nozzle",
+      "Reinf",
+      "Support",
+      "SupportPad"
+    ],
+    "material": "A36",
+    "youngs_modulus_GPa": 203.409,
+    "poissons_ratio": 0.3,
+    "density_kg_m3": 7850,
+    "tensile_yield_strength_MPa": 227.5,
+    "structural_element": "SOLID185",
+    "nodes": 203823,
+    "total_elements": 163219,
+    "structural_solid_elements": 147018,
+    "bonded_contact_regions": 5,
+    "large_deformation": false,
+    "source_files": [
+      "ds.dat",
+      "CAERep.xml",
+      "MatML.xml",
+      "solve.out"
+    ]
+  },
+  "loads": {
+    "nozzle_force_N": [
+      -7264,
+      2506,
+      7282
+    ],
+    "nozzle_moment_from_figure_Nm": [
+      1888,
+      4878,
+      1153
+    ],
+    "nozzle_moment_from_solver_Nm": [
+      1888,
+      4868,
+      1253
+    ],
+    "nozzle_remote_point_local_mm": [
+      634,
+      0,
+      0
+    ],
+    "support_force_local_N": [
+      4000,
+      0,
+      -6928.2
+    ],
+    "fluid_density_kg_m3": 1000,
+    "hydrostatic_acceleration_global_mm_s2": [
+      0,
+      0,
+      -9810
+    ],
+    "hydrostatic_free_surface_global_Z_mm": 14600000
+  },
+  "source_checks": [
+    "Exported and solver moment values differ; the report load table follows the figure.",
+    "Hydrostatic free-surface coordinate and intended units require confirmation.",
+    "Solver log reports zero errors and three warnings: inactive shape checking, SOLID185 wedges in high-gradient regions, and missing material properties for a surface-effect element."
+  ],
+  "documentation_basis": "Source records and exported figures; no solver rerun or independent acceptance assessment."
+}

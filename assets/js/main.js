@@ -61,12 +61,9 @@
     docEl.setAttribute("data-theme", theme);
     docEl.style.colorScheme = theme;
 
-    const heroCover = document.getElementById("hero-cover");
-    if (heroCover) {
-      heroCover.src =
-        theme === "dark"
-          ? "assets/img/Cover/portfolio-dark-v3.jpg"
-          : "assets/img/Cover/portfolio-light-v3.jpg";
+    const themeColor = document.querySelector('meta[name="theme-color"]');
+    if (themeColor) {
+      themeColor.setAttribute("content", theme === "dark" ? "#181818" : "#F2F4F7");
     }
 
     if (shouldStore) {
@@ -108,7 +105,7 @@
       });
   }
 
-  initThemeToggle();
+  if (!docEl.hasAttribute('data-material-states')) initThemeToggle();
 
   /**
    * Header toggle
